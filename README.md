@@ -35,6 +35,7 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
 | # | Problem & Source | Outcome | Key Result | Artifacts | Verification |
 |---:|---|---|---|---|---|
 | **01** | [**Fanelli–Moscardelli Stability Threshold Conjecture**](problems/01-fanelli-moscardelli/)<br><sub>ECAI 2025 (Section 5, `hal-05368668`) · DeepMind `formal-conjectures`</sub> | **`Disproved`** | Proves `K(2m + 1) ≤ m < ⌈(2m+1)/2⌉` for all `m ≥ 3` via a 9-lemma SAT-free proof, settling `K(7)=3, K(9)=4, K(11)=5`. | [Paper](problems/01-fanelli-moscardelli/paper.pdf) · [Lean](problems/01-fanelli-moscardelli/lean/) · [Verify](problems/01-fanelli-moscardelli/verify.py) | `Lean 4.35` · `342 thms` · `2.52s` · `leanchecker + nanoda` |
+| **02** | [**Temporal Fair Division for Chores — 3-Agent Threshold**](problems/03-temporal-fairness-3x8/)<br><sub>Nicholas Teh, Oxford (`arXiv:2611.25892v1`, Section 7)</sub> | **`Proved`** | Proves every 3-agent, 8-chore additive nonnegative instance admits an exact `1`-TEF1 allocation, pinning both thresholds at `m = 9` (`10` `S₃×S₃` classes, `3,231` kernel RUP clauses). | [Paper](problems/03-temporal-fairness-3x8/paper.pdf) · [Lean](problems/03-temporal-fairness-3x8/lean/) · [Verify](problems/03-temporal-fairness-3x8/verify.py) | `Lean 4.35` · `497 thms` · `leanchecker --fresh` · `LRAT` |
 
 ---
 
@@ -50,11 +51,11 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
       <strong>01 · Fanelli–Moscardelli Disproof (ECAI 2025)</strong> — Sharp phase transition at <code>N = 7</code>: <code>K(5) = 3</code> matches <code>⌈5/2⌉</code>, then <code>K(2m+1) ≤ m</code> breaks the conjecture for every odd <code>N ≥ 7</code>.
     </td>
     <td width="50%" valign="top">
-      <a href="problems/01-fanelli-moscardelli/paper.pdf">
-        <img src="problems/01-fanelli-moscardelli/paper_page1.png" alt="Fanelli-Moscardelli Paper Page 1" width="100%"/>
+      <a href="problems/03-temporal-fairness-3x8/README.md">
+        <img src="problems/03-temporal-fairness-3x8/visual.png" alt="Temporal Fair Division 3-Agent Phase Cliff at m=9" width="100%"/>
       </a>
       <br/>
-      <strong>2-Page Formal Paper &amp; Proof Architecture</strong> — Complete 9-lemma proof summary, exact table for <code>N = 3..11</code>, and standalone Lean 4.35.0 module map.
+      <strong>02 · Temporal Fair Division for Chores (Oxford, arXiv:2611.25892)</strong> — Sharp cliff at <code>m = 9</code>: exact <code>1</code>-TEF1 holds universally through <code>m = 8</code> (<code>3⁸</code> compactness + <code>10</code> canonical RUP classes), jumping to unbounded envy at <code>m = 9</code>.
     </td>
   </tr>
 </table>
