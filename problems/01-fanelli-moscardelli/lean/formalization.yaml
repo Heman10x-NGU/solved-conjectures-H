@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Disproof of the Fanelli–Moscardelli Conjecture on Approximate Stable Roommates in Lean 4"
+  description: >-
+    A pure-Init Lean 4.35.0 formalization (zero Mathlib dependencies, zero SAT
+    certificates) disproving the Section 5 conjecture of Fanelli and Moscardelli
+    (ECAI 2025, hal-05368668; google-deepmind/formal-conjectures
+    FanelliMoscardelli.stability_threshold_tight). Proves via an elementary
+    9-lemma structural proof that for every integer m >= 3, every complete strict
+    preference profile on N = 2m + 1 agents admits an m-stable matching, giving
+    K(2m + 1) <= m < ceil((2m + 1)/2) and refuting stability_threshold_tight
+    using only the three standard Lean axioms [propext, Quot.sound, Classical.choice].
+  authors:
+    - "Hemant Kumar"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Hemant Kumar"
+
+classification:
+  arxiv: ["cs.GT", "math.CO"]
+  msc2020: ["91B68", "05C70"]
+
+sources:
+  - title: "Approximately Stable Matching"
+    authors:
+      - "Angelo Fanelli"
+      - "Luca Moscardelli"
+    id: "doi:10.3233/FAIA251234"
+    type: "paper"
+    location: "https://hal.science/hal-05368668/document"
+    relationship: "formalizes"
+    note: >-
+      Disproves the Section 5 open conjecture that the universal rank-improvement
+      stability threshold on complete strict roommates profiles satisfies
+      K(N) = ceil(N/2) for all sufficiently large N.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Paper/ApproximatelyStableMatching.lean"
+    relationship: "builds-on"
+    note: >-
+      Spec.lean reproduces the exact types and semantics of Roommates.Matching,
+      Roommates.CompleteProfile, Roommates.CompleteProfile.partnerRank,
+      Roommates.IsKBlockingPair, Roommates.IsKStable, Roommates.stabilityThreshold,
+      and FanelliMoscardelli.stability_threshold_tight in pure Init with zero Mathlib.
+
+status:
+  scope: >-
+    Proves both compared declarations unconditionally without sorry, native_decide,
+    or custom axioms: FanelliMoscardelli.exists_m_stable_odd (every complete strict
+    profile on 2m + 1 agents for m >= 3 has an m-stable matching) and
+    FanelliMoscardelli.stability_threshold_tight_false (¬ Spec.Statement).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-4-neon", "gpt-6.2-astra"]
+      framework: "T3 Code"
+      tool_setup: >-
+        AI-assisted proof synthesis and pure-Init Lean 4.35.0 formalization directed
+        by Hemant Kumar.
+      cost:
+        wall_time: "completed on 2026-11-27"
+        spend_usd: "subscription-based"
+        hardware: "Apple Silicon Mac and GitHub Actions"
+      prompting_notes: >-
+        Human selected the target conjecture, enforced zero-sorry and pure-Init
+        verification standards, audited spec fidelity and prior art, and directed packaging.
+  spend_usd: "subscription-based"
+  notes: >-
+    Verified mechanically by Lean 4.35.0, leanchecker --fresh, and second-kernel
+    Comparator + nanoda replay on Linux CI.
+
+fidelity:
+  divergences: >-
+    Spec.lean uses pure Init without Mathlib: Matching n represents involutions on
+    Fin n (bijectively equivalent to Roommates.Matching (Fin n)), CompleteProfile n
+    encodes bijective zero-based ranks with self ranked last (equivalent to
+    Roommates.CompleteProfile n), and IsStabilityThreshold characterizes Nat.find
+    in Roommates.stabilityThreshold.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Hemant Kumar (oversight and provenance audit)"
+    - "Independent automated proof and spec-fidelity audit (AUDIT.md)"
+  notes: >-
+    Mechanically verified with zero warnings, leanchecker --fresh, and nanoda
+    second-kernel replay. No external human mathematical referee has reviewed yet.
+
+alignment:
+  namespace: "FanelliMoscardelli"
+  statements:
+    - source: "Fanelli & Moscardelli (ECAI 2025, Section 5) / FormalConjectures stability_threshold_tight"
+      lean: "FanelliMoscardelli.stability_threshold_tight_false"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Refutes stability_threshold_tight unconditionally via exists_m_stable_odd
+        using only [propext, Quot.sound, Classical.choice].
+    - source: "Universal odd-market upper bound K(2m + 1) <= m for m >= 3"
+      lean: "FanelliMoscardelli.exists_m_stable_odd"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Elementary 9-lemma structural proof (zero SAT).
