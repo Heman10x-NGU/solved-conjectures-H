@@ -1,0 +1,541 @@
+{
+  "build": {
+    "command": {
+      "argv": [
+        "/Users/heman10x/.elan/bin/lake",
+        "build",
+        "+MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof"
+      ],
+      "command": "/Users/heman10x/.elan/bin/lake build +MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+      "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+      "duration_seconds": 2.524,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 455,
+        "text": "✔ [3/7] Built MathsConjectures.Problems.FanelliMoscardelliDisproof.Common (434ms)\n✔ [4/7] Built MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity (470ms)\n✔ [5/7] Built MathsConjectures.Problems.FanelliMoscardelliDisproof.Components (413ms)\n✔ [6/7] Built MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges (926ms)\n✔ [7/7] Built MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof (167ms)\nBuild completed successfully (7 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "isolated_project_was": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+    "spec_command": {
+      "argv": [
+        "/Users/heman10x/.elan/bin/lake",
+        "build",
+        "+MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+      ],
+      "command": "/Users/heman10x/.elan/bin/lake build +MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec",
+      "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+      "duration_seconds": 0.264,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 119,
+        "text": "✔ [2/2] Built MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec (166ms)\nBuild completed successfully (2 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "spec_olean_sha256": "5a0c426d799d81ac7cc9dcb10441f4cded252e0899b2f0d9e48fea5f9299add4"
+  },
+  "claim": "disprove",
+  "completed_at": "2026-11-27T13:55:54Z",
+  "errors": [],
+  "generated_at": "2026-11-27T13:55:21Z",
+  "harness": {
+    "command": {
+      "argv": [
+        "/Users/heman10x/.elan/bin/lake",
+        "env",
+        "/Users/heman10x/.elan/bin/lean",
+        "-DwarningAsError=true",
+        "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/harness/_VerifyHarness.lean"
+      ],
+      "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/lean -DwarningAsError=true /Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/harness/_VerifyHarness.lean",
+      "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+      "duration_seconds": 0.632,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 703,
+        "text": "VERIFIER_VERDICT {\"audit_modules\":[\"MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges\",\"MathsConjectures.Problems.FanelliMoscardelliDisproof.Common\",\"MathsConjectures.Problems.FanelliMoscardelliDisproof.Components\",\"MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof\",\"MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity\",\"MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec\"],\"axioms\":[\"propext\",\"Classical.choice\",\"Quot.sound\"],\"claim\":\"disprove\",\"endpoint\":\"Proof.resolution\",\"nonce\":\"40ce557ff5a76b6993d91b4e763a22d57e84ff94fb4e5dcdafac31264fdad255\",\"owned_constants\":443,\"owned_theorems\":342,\"passed\":true,\"reachable_constants\":2276,\"statement\":\"Spec.Statement\"}\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "kernel_binding": "theorem _kernel_bound : ¬ Spec.Statement := Proof.resolution",
+    "sha256": "1428457f782bf2ca6e74aa9d96a5e4ccb1ae7959ffb9f1dc48a8f1cd84d6800d",
+    "verdict": {
+      "audit_modules": [
+        "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+        "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+        "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+        "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+        "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+        "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim": "disprove",
+      "endpoint": "Proof.resolution",
+      "nonce": "40ce557ff5a76b6993d91b4e763a22d57e84ff94fb4e5dcdafac31264fdad255",
+      "owned_constants": 443,
+      "owned_theorems": 342,
+      "passed": true,
+      "reachable_constants": 2276,
+      "statement": "Spec.Statement"
+    }
+  },
+  "kernel_replay": {
+    "checker": "/Users/heman10x/.elan/bin/leanchecker",
+    "commands": [
+      {
+        "argv": [
+          "/Users/heman10x/.elan/bin/lake",
+          "env",
+          "/Users/heman10x/.elan/bin/leanchecker",
+          "--fresh",
+          "-v",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof"
+        ],
+        "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/leanchecker --fresh -v MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+        "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+        "duration_seconds": 25.765,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 82,
+          "text": "replaying MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof with --fresh\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "/Users/heman10x/.elan/bin/lake",
+          "env",
+          "/Users/heman10x/.elan/bin/leanchecker",
+          "-v",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges"
+        ],
+        "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/leanchecker -v MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+        "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+        "duration_seconds": 0.829,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 71,
+          "text": "replaying MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "/Users/heman10x/.elan/bin/lake",
+          "env",
+          "/Users/heman10x/.elan/bin/leanchecker",
+          "-v",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common"
+        ],
+        "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/leanchecker -v MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+        "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+        "duration_seconds": 0.62,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 70,
+          "text": "replaying MathsConjectures.Problems.FanelliMoscardelliDisproof.Common\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "/Users/heman10x/.elan/bin/lake",
+          "env",
+          "/Users/heman10x/.elan/bin/leanchecker",
+          "-v",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components"
+        ],
+        "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/leanchecker -v MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+        "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+        "duration_seconds": 0.496,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 74,
+          "text": "replaying MathsConjectures.Problems.FanelliMoscardelliDisproof.Components\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "/Users/heman10x/.elan/bin/lake",
+          "env",
+          "/Users/heman10x/.elan/bin/leanchecker",
+          "-v",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof"
+        ],
+        "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/leanchecker -v MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+        "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+        "duration_seconds": 0.425,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 69,
+          "text": "replaying MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "/Users/heman10x/.elan/bin/lake",
+          "env",
+          "/Users/heman10x/.elan/bin/leanchecker",
+          "-v",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity"
+        ],
+        "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/leanchecker -v MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+        "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+        "duration_seconds": 0.657,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 72,
+          "text": "replaying MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "/Users/heman10x/.elan/bin/lake",
+          "env",
+          "/Users/heman10x/.elan/bin/leanchecker",
+          "-v",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+        ],
+        "command": "/Users/heman10x/.elan/bin/lake env /Users/heman10x/.elan/bin/leanchecker -v MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec",
+        "cwd": "/Users/heman10x/.t3/userdata/antigravity-tmp/b85c49135498/run-ZnCHNt/maths-conjectures-verify-db_xhvoh/project",
+        "duration_seconds": 0.422,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 68,
+          "text": "replaying MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      }
+    ],
+    "fresh_module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+    "modules": [
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+    ],
+    "status": "completed"
+  },
+  "layers": [
+    {
+      "details": {
+        "hashes": {
+          "Spec.lean": "a5d0bc1dcea9b298c2670344200d9b9d8f7302c2064436d734f51a2ca9bfc6f3",
+          "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+          "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lock_path": "/Users/heman10x/Downloads/claude_dev/personal_projects/Mind-Palace/maths-conjectures-neon/locks/FanelliMoscardelliDisproof.lock.json"
+      },
+      "layer": 1,
+      "message": "Spec.lean, lakefile.toml, and lean-toolchain match their locked SHA-256 hashes exactly",
+      "name": "spec-hash-lock",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_modules": [
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+        ],
+        "external_imports": [
+          "Init"
+        ],
+        "files_scanned": 6
+      },
+      "layer": 2,
+      "message": "proof source closure scanned; no forbidden elaboration, environment mutation, path traversal, shadowing, or out-of-problem import",
+      "name": "import-and-source-boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "proof_duration_seconds": 2.524,
+        "spec_duration_seconds": 0.264,
+        "spec_olean_sha256": "5a0c426d799d81ac7cc9dcb10441f4cded252e0899b2f0d9e48fea5f9299add4"
+      },
+      "layer": 3,
+      "message": "Spec built and .olean-hashed before Proof; Spec.olean remained byte-identical after Proof build",
+      "name": "clean-isolated-build",
+      "passed": true
+    },
+    {
+      "details": {
+        "claim": "disprove"
+      },
+      "layer": 4,
+      "message": "Lean kernel accepted exact definitional binding of Proof.resolution to the locked statement polarity",
+      "name": "kernel-type-binding",
+      "passed": true
+    },
+    {
+      "details": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "owned_constants": 443,
+        "owned_theorems": 342,
+        "reachable_constants": 2276
+      },
+      "layer": 5,
+      "message": "transitive closure and all problem-owned constants use only standard logical axioms and no unsafe/partial/opaque/compiler bypasses",
+      "name": "axiom-and-environment-audit",
+      "passed": true
+    },
+    {
+      "details": {
+        "checker_available": true,
+        "fresh_module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+        "modules": [
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+          "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+        ]
+      },
+      "layer": 6,
+      "message": "fresh leanchecker --fresh and per-module stock-kernel replay passed for every problem module",
+      "name": "fresh-stock-kernel-replay",
+      "passed": true
+    },
+    {
+      "details": {
+        "receipt_file": "VERIFICATION_RECEIPT.json"
+      },
+      "layer": 7,
+      "message": "all gates passed; receipt is written only after hash, boundary, clean build, kernel, audit, nonce, and replay checks",
+      "name": "deterministic-receipt",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "platform": {
+    "machine": "arm64",
+    "python_version": "3.15.0",
+    "release": "27.2.0",
+    "system": "Darwin"
+  },
+  "problem": {
+    "dir": "/Users/heman10x/Downloads/claude_dev/personal_projects/Mind-Palace/maths-conjectures-neon/lean/MathsConjectures/Problems/FanelliMoscardelliDisproof",
+    "dir_relative": "MathsConjectures/Problems/FanelliMoscardelliDisproof",
+    "project_root": "/Users/heman10x/Downloads/claude_dev/personal_projects/Mind-Palace/maths-conjectures-neon/lean"
+  },
+  "receipt_path": "/Users/heman10x/Downloads/claude_dev/personal_projects/Mind-Palace/maths-conjectures-neon/lean/MathsConjectures/Problems/FanelliMoscardelliDisproof/VERIFICATION_RECEIPT.json",
+  "schema_version": 2,
+  "sources": {
+    "audit_modules": [
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+      "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+    ],
+    "external_imports": [
+      "Init"
+    ],
+    "files": [
+      {
+        "bytes": 71793,
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+        "path": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Bridges.lean",
+        "reachable_from_proof": true,
+        "sha256": "c66c9be3cb4f33ffb46bbc9aaf11ffcdc491b1b4a01819ea536a77a71c8c8275"
+      },
+      {
+        "bytes": 35596,
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+        "path": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Common.lean",
+        "reachable_from_proof": true,
+        "sha256": "fd39ba29d0495959681c55008732a504a0553f72161906df116ce156aeb12afa"
+      },
+      {
+        "bytes": 51096,
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+        "path": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Components.lean",
+        "reachable_from_proof": true,
+        "sha256": "f78f9d82357911a191b11af37eef0cc0432c9ea62981ea5f495920cf219ff1e4"
+      },
+      {
+        "bytes": 865,
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+        "path": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Proof.lean",
+        "reachable_from_proof": true,
+        "sha256": "fab7c6cbfbd16f9ce57a87d8831f23441f7d9a143b4624d3d05533e59d642ac3"
+      },
+      {
+        "bytes": 28580,
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+        "path": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Rigidity.lean",
+        "reachable_from_proof": true,
+        "sha256": "5339e8d7f74e09918252b550c89547959a7ccb44ab21d959f171d9d51a71928b"
+      },
+      {
+        "bytes": 2950,
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec",
+        "path": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Spec.lean",
+        "reachable_from_proof": true,
+        "sha256": "a5d0bc1dcea9b298c2670344200d9b9d8f7302c2064436d734f51a2ca9bfc6f3"
+      }
+    ],
+    "local_edges": [
+      {
+        "from": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Bridges.lean",
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Components",
+        "to": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Components.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Common.lean",
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec",
+        "to": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Components.lean",
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity",
+        "to": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Rigidity.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Proof.lean",
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec",
+        "to": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Proof.lean",
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges",
+        "to": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Bridges.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Rigidity.lean",
+        "module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Common",
+        "to": "MathsConjectures/Problems/FanelliMoscardelliDisproof/Common.lean"
+      }
+    ],
+    "proof_module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof",
+    "spec_module": "MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec"
+  },
+  "spec_lock": {
+    "allowed_external_prefixes": [
+      "Init",
+      "Std"
+    ],
+    "hashes": {
+      "Spec.lean": "a5d0bc1dcea9b298c2670344200d9b9d8f7302c2064436d734f51a2ca9bfc6f3",
+      "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+      "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "mode": "disprove",
+    "path": "/Users/heman10x/Downloads/claude_dev/personal_projects/Mind-Palace/maths-conjectures-neon/locks/FanelliMoscardelliDisproof.lock.json",
+    "source": "Fanelli & Moscardelli, ECAI 2025 (hal-05368668); google-deepmind/formal-conjectures FormalConjectures/Paper/ApproximatelyStableMatching.lean (FanelliMoscardelli.stability_threshold_tight)"
+  },
+  "toolchain": {
+    "pin": "leanprover/lean4:v4.35.0"
+  },
+  "tools": {
+    "actual": {
+      "lake": "/Users/heman10x/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lake",
+      "lean": "/Users/heman10x/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean",
+      "leanchecker": "/Users/heman10x/.elan/bin/leanchecker"
+    },
+    "elan_bin": "/Users/heman10x/.elan/bin",
+    "shims": {
+      "elan": "/Users/heman10x/.elan/bin/elan",
+      "lake": "/Users/heman10x/.elan/bin/lake",
+      "lean": "/Users/heman10x/.elan/bin/lean",
+      "leanchecker": "/Users/heman10x/.elan/bin/leanchecker"
+    }
+  },
+  "verdict": "DISPROVED",
+  "verifier": {
+    "name": "verify_lean.py",
+    "path": "/Users/heman10x/Downloads/claude_dev/personal_projects/Mind-Palace/maths-conjectures-neon/scripts/verify_lean.py"
+  }
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="4-Stage Verification Pipeline — Vellum Sepia">
+  <defs>
+    <filter id="cs" x="-6%" y="-6%" width="112%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#543820" flood-opacity="0.07"/>
+    </filter>
+    <style>
+      .card { fill: #FCF7F2; stroke: #E6D7C8; stroke-width: 1.2; }
+      .step { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; fill: #8E735B; font-weight: 700; letter-spacing: 0.04em; }
+      .hdr { font-family: "Baskerville", "Palatino Linotype", Georgia, serif; font-size: 17px; fill: #2E1F14; font-weight: 700; }
+      .txt { font-family: "Palatino Linotype", Georgia, serif; font-size: 13px; fill: #5C4534; }
+      .wire { stroke: #8C6B4F; stroke-width: 1.8; fill: none; stroke-dasharray: 6 5; animation: flow 2.0s linear infinite; }
+      @keyframes flow { from { stroke-dashoffset: 22; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { .wire { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="185" rx="14" fill="#FAF3EC" stroke="#E6D7C8"/>
+  <line x1="278" y1="92" x2="318" y2="92" class="wire"/>
+  <line x1="578" y1="92" x2="618" y2="92" class="wire"/>
+  <line x1="878" y1="92" x2="918" y2="92" class="wire"/>
+
+  <rect x="20" y="22" width="258" height="140" rx="14" class="card" filter="url(#cs)"/>
+  <text x="38" y="48" class="step">01 · IMMUTABLE SPEC</text>
+  <text x="38" y="75" class="hdr">Spec Lock &amp; Verifier</text>
+  <text x="38" y="102" class="txt">Matches primary paper bit-for-bit.</text>
+  <text x="38" y="122" class="txt">SHA-256 locked before proof starts.</text>
+  <text x="38" y="142" class="txt">Prior-art check recorded.</text>
+
+  <rect x="320" y="22" width="258" height="140" rx="14" class="card" filter="url(#cs)"/>
+  <text x="338" y="48" class="step">02 · PROOF SYNTHESIS</text>
+  <text x="338" y="75" class="hdr">Elementary Proof</text>
+  <text x="338" y="102" class="txt">Direct mathematical lemmas or</text>
+  <text x="338" y="122" class="txt">explicit exact counterexamples.</text>
+  <text x="338" y="142" class="txt">Tested by standalone Python.</text>
+
+  <rect x="620" y="22" width="258" height="140" rx="14" class="card" filter="url(#cs)"/>
+  <text x="638" y="48" class="step">03 · FORMAL KERNEL</text>
+  <text x="638" y="75" class="hdr">Lean 4.35 Pure Init</text>
+  <text x="638" y="102" class="txt">Zero sorry, zero Mathlib bloat,</text>
+  <text x="638" y="122" class="txt">zero native_decide / unsafe.</text>
+  <text x="638" y="142" class="txt">Standard logical axioms only.</text>
+
+  <rect x="920" y="22" width="260" height="140" rx="14" fill="#F4EFE8" stroke="#3B6B4C" stroke-width="1.3" filter="url(#cs)"/>
+  <text x="938" y="48" class="step" style="fill:#3B6B4C">04 · INDEPENDENT AUDIT</text>
+  <text x="938" y="75" class="hdr">Dual-Kernel + Priority</text>
+  <text x="938" y="102" class="txt">leanchecker + nanoda replay on</text>
+  <text x="938" y="122" class="txt">clean public Linux CI runners.</text>
+  <text x="938" y="142" class="txt">SHA-256 manifest + Zenodo DOI.</text>
+</svg>

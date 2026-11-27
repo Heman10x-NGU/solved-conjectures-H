@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="solved-conjectures-H — Vellum Sepia">
+  <defs>
+    <filter id="cardShadow" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#543820" flood-opacity="0.08"/>
+    </filter>
+    <style>
+      .title { font-family: "Baskerville", "Palatino Linotype", Georgia, serif; font-size: 46px; font-weight: 600; fill: #2E1F14; letter-spacing: -0.01em; }
+      .sub { font-family: "Palatino Linotype", Georgia, serif; font-size: 18px; fill: #5C4534; font-style: italic; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; fill: #5C4534; }
+      .pill-sage { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; fill: #3B6B4C; font-weight: 700; letter-spacing: 0.04em; }
+      .node-title { font-family: "Baskerville", Georgia, serif; font-size: 14px; fill: #2E1F14; font-weight: 700; }
+      .node-sub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; fill: #8E735B; }
+      .flow-edge { stroke: #8C6B4F; stroke-width: 1.8; fill: none; stroke-dasharray: 6 5; animation: march 2.6s linear infinite; }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+      .pulse-ring { animation: ring 2.8s ease-out infinite; }
+      @keyframes march { from { stroke-dashoffset: 22; } to { stroke-dashoffset: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes ring { 0% { r: 8; opacity: 0.8; } 100% { r: 22; opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .flow-edge, .pulse-dot, .pulse-ring { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="#FAF3EC"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15" fill="none" stroke="#E6D7C8" stroke-width="1.5"/>
+
+  <!-- Subtle editorial header ornament -->
+  <rect x="52" y="42" width="318" height="24" rx="6" fill="#F4DEC8"/>
+  <text x="64" y="58" class="pill-sage" style="fill:#5C4534">✦  LEAN 4.35.0 KERNEL VERIFIED · ZERO SORRY</text>
+
+  <text x="52" y="122" class="title">solved-conjectures-H</text>
+  <text x="52" y="158" class="sub">Machine-verified proofs and disproofs of open mathematical conjectures.</text>
+
+  <line x1="52" y1="184" x2="540" y2="184" stroke="#D4C0AC" stroke-width="1"/>
+
+  <g transform="translate(52, 206)">
+    <rect x="0" y="0" width="160" height="32" rx="8" fill="#FCF7F2" stroke="#E6D7C8" filter="url(#cardShadow)"/>
+    <circle cx="16" cy="16" r="3.8" fill="#3B6B4C" class="pulse-dot"/>
+    <text x="28" y="20" class="mono">Pure Init (0 Mathlib)</text>
+
+    <rect x="174" y="0" width="166" height="32" rx="8" fill="#FCF7F2" stroke="#E6D7C8" filter="url(#cardShadow)"/>
+    <circle cx="190" cy="16" r="3.8" fill="#8C6B4F"/>
+    <text x="202" y="20" class="mono">leanchecker + nanoda</text>
+
+    <rect x="354" y="0" width="168" height="32" rx="8" fill="#FCF7F2" stroke="#E6D7C8" filter="url(#cardShadow)"/>
+    <circle cx="370" cy="16" r="3.8" fill="#A34828"/>
+    <text x="382" y="20" class="mono">Apache-2.0 / CC-BY</text>
+  </g>
+
+  <!-- Right-side fine sepia verification lattice -->
+  <g>
+    <path d="M 762 96 C 806 96, 816 150, 860 150" class="flow-edge"/>
+    <path d="M 762 204 C 806 204, 816 150, 860 150" class="flow-edge"/>
+    <path d="M 992 150 L 1052 150" class="flow-edge"/>
+
+    <rect x="636" y="64" width="126" height="64" rx="12" fill="#FCF7F2" stroke="#E6D7C8" filter="url(#cardShadow)"/>
+    <text x="652" y="92" class="node-title">Spec.lean</text>
+    <text x="652" y="112" class="node-sub">SHA-256 locked</text>
+
+    <rect x="636" y="172" width="126" height="64" rx="12" fill="#FCF7F2" stroke="#E6D7C8" filter="url(#cardShadow)"/>
+    <text x="652" y="200" class="node-title">Proof.lean</text>
+    <text x="652" y="220" class="node-sub">3 standard axioms</text>
+
+    <rect x="860" y="112" width="132" height="76" rx="12" fill="#FCF7F2" stroke="#C59B76" stroke-width="1.3" filter="url(#cardShadow)"/>
+    <text x="876" y="140" class="node-title">Dual Kernel</text>
+    <text x="876" y="159" class="node-sub">leanchecker</text>
+    <text x="876" y="175" class="node-sub">+ nanoda replay</text>
+
+    <circle cx="1078" cy="150" r="8" fill="none" stroke="#3B6B4C" stroke-width="1.8" class="pulse-ring"/>
+    <circle cx="1078" cy="150" r="24" fill="#E6EFE8" stroke="#3B6B4C" stroke-width="1.8"/>
+    <path d="M 1068 150 L 1075 157 L 1089 142" fill="none" stroke="#3B6B4C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1078" y="196" text-anchor="middle" class="pill-sage">Q.E.D.</text>
+    <text x="1078" y="213" text-anchor="middle" class="node-sub">by Hemant</text>
+  </g>
+</svg>

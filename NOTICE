@@ -1,0 +1,18 @@
+solved-conjectures-H
+Copyright 2026 Hemant (Heman10x-NGU)
+
+This repository contains original machine-verified mathematical proofs,
+counterexamples, verification scripts, and academic writeups authored and
+curated by Hemant (https://github.com/Heman10x-NGU/solved-conjectures-H).
+
+Under Section 4(d) of the Apache License, Version 2.0, any redistribution or
+derivative work of the Lean 4 formalizations or Python verifiers in this
+repository MUST retain a readable copy of this NOTICE file and attribute the
+original source repository and author.
+
+All accompanying prose, PDFs, figures, and diagrams are licensed under
+CC-BY-4.0 (see LICENSE-CC.md) and require explicit academic attribution.
+
+Cryptographic provenance manifests (PROVENANCE.sha256), signed release tags,
+and Zenodo / Software Heritage archival identifiers establish public priority
+of authorship for every release in this repository.

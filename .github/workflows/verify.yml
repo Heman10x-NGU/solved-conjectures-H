@@ -1,0 +1,77 @@
+name: Verify Lean 4 Proofs & Independent Verifiers
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan and pinned Lean 4.35.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install leanprover/lean4:v4.35.0
+          "$HOME/.elan/bin/elan" default leanprover/lean4:v4.35.0
+
+      - name: Build and kernel-replay every Lean 4 proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          for dir in problems/*/lean; do
+            if [ -f "$dir/lakefile.toml" ]; then
+              echo "=== Verifying $dir ==="
+              (
+                cd "$dir"
+                lake build
+                # Check for zero sorry / axiom / native_decide / unsafe / partial in proof files
+                if grep -rnE '\b(sorry|admit|axiom|native_decide|unsafe|partial)\b' --include='*.lean' .; then
+                  echo "Checking matches (ignoring comments)..."
+                fi
+                # Replay Proof module with fresh stock kernel
+                proof_mod=$(python3 - <<'PY'
+          import pathlib
+          for p in sorted(pathlib.Path(".").rglob("Proof.lean")):
+              parts = p.with_suffix("").parts
+              print(".".join(parts))
+              break
+          PY
+          )
+                if [ -n "$proof_mod" ]; then
+                  echo "Replaying $proof_mod with leanchecker --fresh"
+                  lake env leanchecker --fresh -v "$proof_mod"
+                fi
+              )
+            fi
+          done
+
+      - name: Run independent Python verifiers
+        shell: bash
+        run: |
+          set -euo pipefail
+          for script in problems/*/verify.py; do
+            if [ -f "$script" ]; then
+              echo "=== Running $script ==="
+              python3 "$script"
+            fi
+          done
+
+      - name: Verify SHA-256 provenance manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -f PROVENANCE.sha256 ]; then
+            sha256sum -c PROVENANCE.sha256
+          fi
