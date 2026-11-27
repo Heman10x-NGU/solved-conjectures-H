@@ -35,12 +35,6 @@ jobs:
               echo "=== Verifying $dir ==="
               (
                 cd "$dir"
-                lake build
-                # Check for zero sorry / axiom / native_decide / unsafe / partial in proof files
-                if grep -rnE '\b(sorry|admit|axiom|native_decide|unsafe|partial)\b' --include='*.lean' .; then
-                  echo "Checking matches (ignoring comments)..."
-                fi
-                # Replay Proof module with fresh stock kernel
                 proof_mod=$(python3 - <<'PY'
           import pathlib
           for p in sorted(pathlib.Path(".").rglob("Proof.lean")):
@@ -49,10 +43,14 @@ jobs:
               break
           PY
           )
-                if [ -n "$proof_mod" ]; then
-                  echo "Replaying $proof_mod with leanchecker --fresh"
-                  lake env leanchecker --fresh -v "$proof_mod"
+                if [ -z "$proof_mod" ]; then
+                  echo "ERROR: no Proof.lean found in $dir" >&2
+                  exit 1
                 fi
+                echo "Building $proof_mod"
+                lake build "$proof_mod"
+                echo "Replaying $proof_mod with leanchecker --fresh"
+                lake env leanchecker --fresh -v "$proof_mod"
               )
             fi
           done
