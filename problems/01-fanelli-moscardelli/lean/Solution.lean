@@ -1,6 +1,10 @@
-import Init
-import MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec
-import MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof
+module
+
+public import Init
+public import MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec
+public import MathsConjectures.Problems.FanelliMoscardelliDisproof.Proof
+
+@[expose] public section
 
 /-!
 # Fanelli–Moscardelli Conjecture — Verified Disproof (Solution)

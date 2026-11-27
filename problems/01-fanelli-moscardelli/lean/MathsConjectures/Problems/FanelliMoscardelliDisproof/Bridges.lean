@@ -1,5 +1,9 @@
-import Init
-import MathsConjectures.Problems.FanelliMoscardelliDisproof.Components
+module
+
+public import Init
+public import MathsConjectures.Problems.FanelliMoscardelliDisproof.Components
+
+@[expose] public section
 
 namespace FanelliMoscardelliDisproof
 

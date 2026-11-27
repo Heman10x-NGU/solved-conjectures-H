@@ -1,6 +1,10 @@
-import Init
-import MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec
-import MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges
+module
+
+public import Init
+public import MathsConjectures.Problems.FanelliMoscardelliDisproof.Spec
+public import MathsConjectures.Problems.FanelliMoscardelliDisproof.Bridges
+
+@[expose] public section
 
 namespace FanelliMoscardelliDisproof
 

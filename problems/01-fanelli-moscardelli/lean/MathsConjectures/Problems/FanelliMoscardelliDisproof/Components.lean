@@ -1,5 +1,9 @@
-import Init
-import MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity
+module
+
+public import Init
+public import MathsConjectures.Problems.FanelliMoscardelliDisproof.Rigidity
+
+@[expose] public section
 
 namespace FanelliMoscardelliDisproof
 
