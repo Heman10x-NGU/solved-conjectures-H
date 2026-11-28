@@ -37,6 +37,7 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
 | **01** | [**Fanelli–Moscardelli Stability Threshold Conjecture**](problems/01-fanelli-moscardelli/)<br><sub>ECAI 2025 (Section 5, `hal-05368668`) · DeepMind `formal-conjectures`</sub> | **`Disproved`** | Proves `K(2m + 1) ≤ m < ⌈(2m+1)/2⌉` for all `m ≥ 3` via a 9-lemma SAT-free proof, settling `K(7)=3, K(9)=4, K(11)=5`. | [Paper](problems/01-fanelli-moscardelli/paper.pdf) · [Lean](problems/01-fanelli-moscardelli/lean/) · [Verify](problems/01-fanelli-moscardelli/verify.py) | `Lean 4.35` · `342 thms` · `2.52s` · `leanchecker + nanoda` |
 | **02** | [**Temporal Fair Division for Chores — 3-Agent Threshold**](problems/03-temporal-fairness-3x8/)<br><sub>Nicholas Teh, Oxford (`arXiv:2611.25892v1`, Section 7)</sub> | **`Proved`** | Proves every 3-agent, 8-chore additive nonnegative instance admits an exact `1`-TEF1 allocation, pinning both thresholds at `m = 9` (`10` `S₃×S₃` classes, `3,231` kernel RUP clauses). | [Paper](problems/03-temporal-fairness-3x8/paper.pdf) · [Lean](problems/03-temporal-fairness-3x8/lean/) · [Verify](problems/03-temporal-fairness-3x8/verify.py) | `Lean 4.35` · `497 thms` · `leanchecker --fresh` · `LRAT` |
 | **03** | [**Self-Orthogonal `[q+2, 3, q]` MDS Codes — Complete Even-`q` Classification**](problems/04-liu-mds-even-all/)<br><sub>Shu Liu (`arXiv:2611.30048v1`, Conjecture 1)</sub> | **`Disproved + Classified`** | Proves `HasCode (2ᵐ) K ↔ 4 ≤ m` for every even `q = 2ᵐ ≥ 4` and every `F2Field (2ᵐ)`: holds at `q = 4, 8` (quadratic annihilators), fails for all `q ≥ 16` (Subiaco + translation hyperovals). | [Paper](problems/04-liu-mds-even-all/paper.pdf) · [Lean](problems/04-liu-mds-even-all/lean/) · [Verify](problems/04-liu-mds-even-all/verify.py) | `Lean 4.35` · `606 thms` · `34.8s` · `leanchecker --fresh` |
+| **04** | [**Board Game Parking Functions — Universal Motzkin Formula**](problems/05-board-game-parking-52/)<br><sub>Clifton, Harris & Khaqan (`arXiv:2611.29890v1`, Question 5.2)</sub> | **`Proved`** | Proves unconditionally for every `k ∈ ℕ` and `n > k` that `|Out_B⁻¹(1..k, n..k+1)|` is an explicit finite integer linear combination of shifted Motzkin numbers via Catalan–Ballot recurrence and block-deletion bijection. | [Paper](problems/05-board-game-parking-52/paper.pdf) · [Lean](problems/05-board-game-parking-52/lean/) · [Verify](problems/05-board-game-parking-52/verify.py) | `Lean 4.35` · `1,601 thms` · `leanchecker --fresh` |
 
 ---
 
@@ -68,11 +69,11 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
       <strong>03 · Self-Orthogonal MDS Codes (arXiv:2611.30048)</strong> — Complete even-<code>q</code> classification: impossible at <code>q = 4, 8</code>, exists for every <code>q = 2ᵐ ≥ 16</code> via Subiaco and translation hyperovals.
     </td>
     <td width="50%" valign="top">
-      <a href="problems/04-liu-mds-even-all/paper.pdf">
-        <img src="problems/04-liu-mds-even-all/paper_page1.png" alt="Liu Conjecture 1 Paper Page 1" width="100%"/>
+      <a href="problems/05-board-game-parking-52/README.md">
+        <img src="problems/05-board-game-parking-52/visual.png" alt="Universal Motzkin Formula for Backgammon Parking" width="100%"/>
       </a>
       <br/>
-      <strong>03 · 2-Page Formal Paper</strong> — Four-regime algebraic classification over arbitrary characteristic-2 finite fields <code>F2Field (2ᵐ)</code> (pure <code>Init</code>, 606 theorems).
+      <strong>04 · Board Game Parking Functions (arXiv:2611.29890, Q5.2)</strong> — Universal shifted Motzkin formula for every <code>k ≥ 0</code> and <code>n &gt; k</code> via Catalan–Ballot recurrence and block-deletion bijection (1,601 theorems).
     </td>
   </tr>
 </table>

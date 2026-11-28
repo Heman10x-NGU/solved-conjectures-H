@@ -1,0 +1,668 @@
+{
+  "build": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.BoardGameParking52.Proof"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.BoardGameParking52.Proof",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+      "duration_seconds": 28.404,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 662,
+        "text": "✔ [3/10] Built MathsConjectures.Problems.BoardGameParking52.Ballot (1.6s)\n✔ [4/10] Built MathsConjectures.Problems.BoardGameParking52.BoardBasics (1.9s)\n✔ [5/10] Built MathsConjectures.Problems.BoardGameParking52.BallotCount (1.9s)\n✔ [6/10] Built MathsConjectures.Problems.BoardGameParking52.Recurrence (4.7s)\n✔ [7/10] Built MathsConjectures.Problems.BoardGameParking52.CatalanRec (5.1s)\n✔ [8/10] Built MathsConjectures.Problems.BoardGameParking52.MotzkinRec (2.3s)\n✔ [9/10] Built MathsConjectures.Problems.BoardGameParking52.BackgammonRev (9.9s)\n✔ [10/10] Built MathsConjectures.Problems.BoardGameParking52.Proof (833ms)\nBuild completed successfully (10 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1500
+    },
+    "isolated_project_was": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+    "spec_command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.BoardGameParking52.Spec"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.BoardGameParking52.Spec",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+      "duration_seconds": 1.989,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 110,
+        "text": "✔ [2/2] Built MathsConjectures.Problems.BoardGameParking52.Spec (1.8s)\nBuild completed successfully (2 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1500
+    },
+    "spec_olean_sha256": "9f66665f6575ff780d175cfb9e2cf6badafa95b5169ed8824a783b6a72412db1"
+  },
+  "claim": "prove",
+  "completed_at": "2026-11-27T09:32:37Z",
+  "errors": [],
+  "generated_at": "2026-11-27T09:29:59Z",
+  "harness": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "env",
+        "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+        "-DwarningAsError=true",
+        "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\harness\\_VerifyHarness.lean"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\lean.exe -DwarningAsError=true C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\harness\\_VerifyHarness.lean",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+      "duration_seconds": 2.619,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 838,
+        "text": "VERIFIER_VERDICT {\"audit_modules\":[\"MathsConjectures.Problems.BoardGameParking52.BackgammonRev\",\"MathsConjectures.Problems.BoardGameParking52.Ballot\",\"MathsConjectures.Problems.BoardGameParking52.BallotCount\",\"MathsConjectures.Problems.BoardGameParking52.BoardBasics\",\"MathsConjectures.Problems.BoardGameParking52.CatalanRec\",\"MathsConjectures.Problems.BoardGameParking52.MotzkinRec\",\"MathsConjectures.Problems.BoardGameParking52.Proof\",\"MathsConjectures.Problems.BoardGameParking52.Recurrence\",\"MathsConjectures.Problems.BoardGameParking52.Spec\"],\"axioms\":[\"propext\",\"Classical.choice\",\"Quot.sound\"],\"claim\":\"prove\",\"endpoint\":\"Proof.resolution\",\"nonce\":\"5633852d1223c00f6dc3dc09ba7967e17ad5db37a1b8b3f331bb7c278b05488a\",\"owned_constants\":1724,\"owned_theorems\":1601,\"passed\":true,\"reachable_constants\":4128,\"statement\":\"Spec.Statement\"}\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1500
+    },
+    "kernel_binding": "theorem _kernel_bound : Spec.Statement := Proof.resolution",
+    "sha256": "8d50ae722e7ed3c02c767ef12a4b2664d4ad2f8306339e0b896bc96ee4d35a77",
+    "verdict": {
+      "audit_modules": [
+        "MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+        "MathsConjectures.Problems.BoardGameParking52.Ballot",
+        "MathsConjectures.Problems.BoardGameParking52.BallotCount",
+        "MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+        "MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+        "MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+        "MathsConjectures.Problems.BoardGameParking52.Proof",
+        "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+        "MathsConjectures.Problems.BoardGameParking52.Spec"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim": "prove",
+      "endpoint": "Proof.resolution",
+      "nonce": "5633852d1223c00f6dc3dc09ba7967e17ad5db37a1b8b3f331bb7c278b05488a",
+      "owned_constants": 1724,
+      "owned_theorems": 1601,
+      "passed": true,
+      "reachable_constants": 4128,
+      "statement": "Spec.Statement"
+    }
+  },
+  "kernel_replay": {
+    "checker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "--fresh",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe --fresh -v MathsConjectures.Problems.BoardGameParking52.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 85.231,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 74,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.Proof with --fresh\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.BackgammonRev"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 9.057,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 69,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.BackgammonRev\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.Ballot"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.Ballot",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 3.093,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 62,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.Ballot\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.BallotCount"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.BallotCount",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 3.389,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 67,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.BallotCount\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.BoardBasics"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 3.45,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 67,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.BoardBasics\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.CatalanRec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 5.725,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 66,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.CatalanRec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.MotzkinRec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 3.377,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 66,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.MotzkinRec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 2.626,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 61,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.Proof\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.Recurrence"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.Recurrence",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 5.164,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 66,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.Recurrence\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BoardGameParking52.Spec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BoardGameParking52.Spec",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-dp08aiie\\project",
+        "duration_seconds": 2.607,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 60,
+          "text": "replaying MathsConjectures.Problems.BoardGameParking52.Spec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1500
+      }
+    ],
+    "fresh_module": "MathsConjectures.Problems.BoardGameParking52.Proof",
+    "modules": [
+      "MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+      "MathsConjectures.Problems.BoardGameParking52.Ballot",
+      "MathsConjectures.Problems.BoardGameParking52.BallotCount",
+      "MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+      "MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+      "MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+      "MathsConjectures.Problems.BoardGameParking52.Proof",
+      "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+      "MathsConjectures.Problems.BoardGameParking52.Spec"
+    ],
+    "status": "completed"
+  },
+  "layers": [
+    {
+      "details": {
+        "hashes": {
+          "Spec.lean": "033639baca2c5b6f8d2c5934064df4f0ff7f24eb640d9024950c9752fc35e3b5",
+          "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+          "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lock_path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\BoardGameParking52.lock.json"
+      },
+      "layer": 1,
+      "message": "Spec.lean, lakefile.toml, and lean-toolchain match their locked SHA-256 hashes exactly",
+      "name": "spec-hash-lock",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_modules": [
+          "MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+          "MathsConjectures.Problems.BoardGameParking52.Ballot",
+          "MathsConjectures.Problems.BoardGameParking52.BallotCount",
+          "MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+          "MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+          "MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+          "MathsConjectures.Problems.BoardGameParking52.Proof",
+          "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+          "MathsConjectures.Problems.BoardGameParking52.Spec"
+        ],
+        "external_imports": [],
+        "files_scanned": 9
+      },
+      "layer": 2,
+      "message": "proof source closure scanned; no forbidden elaboration, environment mutation, path traversal, shadowing, or out-of-problem import",
+      "name": "import-and-source-boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "proof_duration_seconds": 28.404,
+        "spec_duration_seconds": 1.989,
+        "spec_olean_sha256": "9f66665f6575ff780d175cfb9e2cf6badafa95b5169ed8824a783b6a72412db1"
+      },
+      "layer": 3,
+      "message": "Spec built and .olean-hashed before Proof; Spec.olean remained byte-identical after Proof build",
+      "name": "clean-isolated-build",
+      "passed": true
+    },
+    {
+      "details": {
+        "claim": "prove"
+      },
+      "layer": 4,
+      "message": "Lean kernel accepted exact definitional binding of Proof.resolution to the locked statement polarity",
+      "name": "kernel-type-binding",
+      "passed": true
+    },
+    {
+      "details": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "owned_constants": 1724,
+        "owned_theorems": 1601,
+        "reachable_constants": 4128
+      },
+      "layer": 5,
+      "message": "transitive closure and all problem-owned constants use only standard logical axioms and no unsafe/partial/opaque/compiler bypasses",
+      "name": "axiom-and-environment-audit",
+      "passed": true
+    },
+    {
+      "details": {
+        "checker_available": true,
+        "fresh_module": "MathsConjectures.Problems.BoardGameParking52.Proof",
+        "modules": [
+          "MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+          "MathsConjectures.Problems.BoardGameParking52.Ballot",
+          "MathsConjectures.Problems.BoardGameParking52.BallotCount",
+          "MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+          "MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+          "MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+          "MathsConjectures.Problems.BoardGameParking52.Proof",
+          "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+          "MathsConjectures.Problems.BoardGameParking52.Spec"
+        ]
+      },
+      "layer": 6,
+      "message": "fresh leanchecker --fresh and per-module stock-kernel replay passed for every problem module",
+      "name": "fresh-stock-kernel-replay",
+      "passed": true
+    },
+    {
+      "details": {
+        "receipt_file": "VERIFICATION_RECEIPT.json"
+      },
+      "layer": 7,
+      "message": "all gates passed; receipt is written only after hash, boundary, clean build, kernel, audit, nonce, and replay checks",
+      "name": "deterministic-receipt",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "platform": {
+    "machine": "AMD64",
+    "python_version": "3.13.0",
+    "release": "11",
+    "system": "Windows"
+  },
+  "problem": {
+    "dir": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\BoardGameParking52",
+    "dir_relative": "MathsConjectures/Problems/BoardGameParking52",
+    "project_root": "D:\\ai-dev-asus\\maths-conjectures\\lean"
+  },
+  "receipt_path": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\BoardGameParking52\\VERIFICATION_RECEIPT.json",
+  "schema_version": 2,
+  "sources": {
+    "audit_modules": [
+      "MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+      "MathsConjectures.Problems.BoardGameParking52.Ballot",
+      "MathsConjectures.Problems.BoardGameParking52.BallotCount",
+      "MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+      "MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+      "MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+      "MathsConjectures.Problems.BoardGameParking52.Proof",
+      "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+      "MathsConjectures.Problems.BoardGameParking52.Spec"
+    ],
+    "external_imports": [],
+    "files": [
+      {
+        "bytes": 115384,
+        "module": "MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+        "path": "MathsConjectures/Problems/BoardGameParking52/BackgammonRev.lean",
+        "reachable_from_proof": true,
+        "sha256": "864da2c2d301c3228f63d7951a9a314e0ad20e0654271ebf6142bf1514d698b4"
+      },
+      {
+        "bytes": 17143,
+        "module": "MathsConjectures.Problems.BoardGameParking52.Ballot",
+        "path": "MathsConjectures/Problems/BoardGameParking52/Ballot.lean",
+        "reachable_from_proof": true,
+        "sha256": "4e4be2e15fa9916a2bce6f85416b3a74b59eae06c366130764aba3488db673c6"
+      },
+      {
+        "bytes": 24269,
+        "module": "MathsConjectures.Problems.BoardGameParking52.BallotCount",
+        "path": "MathsConjectures/Problems/BoardGameParking52/BallotCount.lean",
+        "reachable_from_proof": true,
+        "sha256": "411c5ba38c5de392be47e28755d4bef3a992f8b6e2b060e910e6cee56521729b"
+      },
+      {
+        "bytes": 23978,
+        "module": "MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+        "path": "MathsConjectures/Problems/BoardGameParking52/BoardBasics.lean",
+        "reachable_from_proof": true,
+        "sha256": "9f82741bd8e63e7e9d1df6bb3118dd6019a5c42dce770bb907565d5668393810"
+      },
+      {
+        "bytes": 69018,
+        "module": "MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+        "path": "MathsConjectures/Problems/BoardGameParking52/CatalanRec.lean",
+        "reachable_from_proof": true,
+        "sha256": "4295f3cf7f2318f7263f7be529299c6729db361802f68154e2352a1cce43c0ce"
+      },
+      {
+        "bytes": 37849,
+        "module": "MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+        "path": "MathsConjectures/Problems/BoardGameParking52/MotzkinRec.lean",
+        "reachable_from_proof": true,
+        "sha256": "1158bcb508afeebb7701634fd5a7bd72f31e97b076ecf5094a5dcda550d904f0"
+      },
+      {
+        "bytes": 906,
+        "module": "MathsConjectures.Problems.BoardGameParking52.Proof",
+        "path": "MathsConjectures/Problems/BoardGameParking52/Proof.lean",
+        "reachable_from_proof": true,
+        "sha256": "d469711fa288b8abb471bb001abde8cc70647fdc8d240638e1ce9bafa7f51db0"
+      },
+      {
+        "bytes": 44652,
+        "module": "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+        "path": "MathsConjectures/Problems/BoardGameParking52/Recurrence.lean",
+        "reachable_from_proof": true,
+        "sha256": "031a354ed66df18f36793d3bd77c867b2bdc90971b3062dd65352ea7c16a8785"
+      },
+      {
+        "bytes": 3836,
+        "module": "MathsConjectures.Problems.BoardGameParking52.Spec",
+        "path": "MathsConjectures/Problems/BoardGameParking52/Spec.lean",
+        "reachable_from_proof": true,
+        "sha256": "033639baca2c5b6f8d2c5934064df4f0ff7f24eb640d9024950c9752fc35e3b5"
+      }
+    ],
+    "local_edges": [
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/BackgammonRev.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.CatalanRec",
+        "to": "MathsConjectures/Problems/BoardGameParking52/CatalanRec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/Ballot.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.Spec",
+        "to": "MathsConjectures/Problems/BoardGameParking52/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/BallotCount.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.BoardBasics",
+        "to": "MathsConjectures/Problems/BoardGameParking52/BoardBasics.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/BoardBasics.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.Ballot",
+        "to": "MathsConjectures/Problems/BoardGameParking52/Ballot.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/CatalanRec.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+        "to": "MathsConjectures/Problems/BoardGameParking52/Recurrence.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/MotzkinRec.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.Recurrence",
+        "to": "MathsConjectures/Problems/BoardGameParking52/Recurrence.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/Proof.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.Spec",
+        "to": "MathsConjectures/Problems/BoardGameParking52/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/Proof.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.MotzkinRec",
+        "to": "MathsConjectures/Problems/BoardGameParking52/MotzkinRec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/Proof.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.BackgammonRev",
+        "to": "MathsConjectures/Problems/BoardGameParking52/BackgammonRev.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/BoardGameParking52/Recurrence.lean",
+        "module": "MathsConjectures.Problems.BoardGameParking52.BallotCount",
+        "to": "MathsConjectures/Problems/BoardGameParking52/BallotCount.lean"
+      }
+    ],
+    "proof_module": "MathsConjectures.Problems.BoardGameParking52.Proof",
+    "spec_module": "MathsConjectures.Problems.BoardGameParking52.Spec"
+  },
+  "spec_lock": {
+    "allowed_external_prefixes": [
+      "Init",
+      "Std"
+    ],
+    "hashes": {
+      "Spec.lean": "033639baca2c5b6f8d2c5934064df4f0ff7f24eb640d9024950c9752fc35e3b5",
+      "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+      "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "mode": "prove",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\BoardGameParking52.lock.json",
+    "source": "Clifton, Harris, Khaqan, arXiv:2611.29890v1, Question 5.2"
+  },
+  "toolchain": {
+    "pin": "leanprover/lean4:v4.35.0"
+  },
+  "tools": {
+    "actual": {
+      "lake": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    },
+    "elan_bin": "C:\\Users\\hemant\\.elan\\bin",
+    "shims": {
+      "elan": "C:\\Users\\hemant\\.elan\\bin\\elan.exe",
+      "lake": "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    }
+  },
+  "verdict": "PROVED",
+  "verifier": {
+    "name": "verify_lean.py",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\scripts\\verify_lean.py"
+  }
+}
