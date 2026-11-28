@@ -1,0 +1,619 @@
+{
+  "build": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.LiuMdsEvenAll.Proof"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+      "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+      "duration_seconds": 35.02,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 2498,
+        "text": "✔ [2/6] Built MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra (2.7s)\n✔ [4/8] Built MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch (3.8s)\n✔ [5/8] Built MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport (1.7s)\n⚠ [6/8] Built MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility (10s)\nwarning: MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean:689:52: This simp argument is unused:\n  mul_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [det3, hp0, K2.one_mul, zero_mul, add_zero, K2.zero_add] at hd\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean:689:62: This simp argument is unused:\n  add_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [det3, hp0, K2.one_mul, zero_mul, mul_zero, K2.zero_add] at hd\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean:694:52: This simp argument is unused:\n  mul_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [det3, hp0, K2.one_mul, zero_mul, add_zero, K2.zero_add] at hd\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean:699:52: This simp argument is unused:\n  mul_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [det3, hp0, K2.one_mul, zero_mul, add_zero, K2.zero_add] at hd\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean:817:17: Variable name `hk` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hk\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nwarning: MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean:921:48: This simp argument is unused:\n  add_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [det3, hp0, K3.one_mul, zero_mul, K3.zero_add] at hd\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n✔ [7/8] Built MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts (15s)\n✔ [8/8] Built MathsConjectures.Problems.LiuMdsEvenAll.Proof (930ms)\nBuild completed successfully (8 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1200
+    },
+    "isolated_project_was": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+    "spec_command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.LiuMdsEvenAll.Spec"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+      "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+      "duration_seconds": 1.375,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 105,
+        "text": "✔ [2/2] Built MathsConjectures.Problems.LiuMdsEvenAll.Spec (1.2s)\nBuild completed successfully (2 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1200
+    },
+    "spec_olean_sha256": "c8607bffdcfbefff4c1fcd7e54e46a03a3d1be510f1afce7a4fc35e43641ec5d"
+  },
+  "claim": "prove",
+  "completed_at": "2026-11-27T06:36:55Z",
+  "errors": [],
+  "generated_at": "2026-11-27T06:34:10Z",
+  "harness": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "env",
+        "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+        "-DwarningAsError=true",
+        "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\harness\\_VerifyHarness.lean"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\lean.exe -DwarningAsError=true C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\harness\\_VerifyHarness.lean",
+      "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+      "duration_seconds": 4.24,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 705,
+        "text": "VERIFIER_VERDICT {\"audit_modules\":[\"MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra\",\"MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport\",\"MathsConjectures.Problems.LiuMdsEvenAll.Proof\",\"MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts\",\"MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility\",\"MathsConjectures.Problems.LiuMdsEvenAll.Spec\",\"MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch\"],\"axioms\":[\"propext\",\"Classical.choice\",\"Quot.sound\"],\"claim\":\"prove\",\"endpoint\":\"Proof.resolution\",\"nonce\":\"f5a718e4bdc39a022dce14fd6440be7b4fe3bbd3f65008d683b698b7ad032f7b\",\"owned_constants\":792,\"owned_theorems\":606,\"passed\":true,\"reachable_constants\":3961,\"statement\":\"Spec.Statement\"}\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1200
+    },
+    "kernel_binding": "theorem _kernel_bound : Spec.Statement := Proof.resolution",
+    "sha256": "79c0fa0dd7be120527461abb748d83b95e3162039648c59babc2b7fdfbb6a42a",
+    "verdict": {
+      "audit_modules": [
+        "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+        "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+        "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+        "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+        "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+        "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim": "prove",
+      "endpoint": "Proof.resolution",
+      "nonce": "f5a718e4bdc39a022dce14fd6440be7b4fe3bbd3f65008d683b698b7ad032f7b",
+      "owned_constants": 792,
+      "owned_theorems": 606,
+      "passed": true,
+      "reachable_constants": 3961,
+      "statement": "Spec.Statement"
+    }
+  },
+  "kernel_replay": {
+    "checker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "--fresh",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe --fresh -v MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 86.605,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 69,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.Proof with --fresh\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 3.553,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 2.814,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 65,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 2.944,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 56,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.Proof\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 9.766,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 61,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 10.319,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 69,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.Spec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 2.857,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 55,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.Spec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-_2dq6hux\\project",
+        "duration_seconds": 4.392,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 68,
+          "text": "replaying MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      }
+    ],
+    "fresh_module": "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+    "modules": [
+      "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+      "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+      "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+      "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+      "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+      "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+      "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch"
+    ],
+    "status": "completed"
+  },
+  "layers": [
+    {
+      "details": {
+        "hashes": {
+          "Spec.lean": "dbb3e15c6b5e479af7b3cf161e02c3f83f54ba3ed9b4258a2d5d9ef862a1b94a",
+          "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+          "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lock_path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\LiuMdsEvenAll.lock.json"
+      },
+      "layer": 1,
+      "message": "Spec.lean, lakefile.toml, and lean-toolchain match their locked SHA-256 hashes exactly",
+      "name": "spec-hash-lock",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_modules": [
+          "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+          "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+          "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+          "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+          "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+          "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+          "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch"
+        ],
+        "external_imports": [],
+        "files_scanned": 7
+      },
+      "layer": 2,
+      "message": "proof source closure scanned; no forbidden elaboration, environment mutation, path traversal, shadowing, or out-of-problem import",
+      "name": "import-and-source-boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "proof_duration_seconds": 35.02,
+        "spec_duration_seconds": 1.375,
+        "spec_olean_sha256": "c8607bffdcfbefff4c1fcd7e54e46a03a3d1be510f1afce7a4fc35e43641ec5d"
+      },
+      "layer": 3,
+      "message": "Spec built and .olean-hashed before Proof; Spec.olean remained byte-identical after Proof build",
+      "name": "clean-isolated-build",
+      "passed": true
+    },
+    {
+      "details": {
+        "claim": "prove"
+      },
+      "layer": 4,
+      "message": "Lean kernel accepted exact definitional binding of Proof.resolution to the locked statement polarity",
+      "name": "kernel-type-binding",
+      "passed": true
+    },
+    {
+      "details": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "owned_constants": 792,
+        "owned_theorems": 606,
+        "reachable_constants": 3961
+      },
+      "layer": 5,
+      "message": "transitive closure and all problem-owned constants use only standard logical axioms and no unsafe/partial/opaque/compiler bypasses",
+      "name": "axiom-and-environment-audit",
+      "passed": true
+    },
+    {
+      "details": {
+        "checker_available": true,
+        "fresh_module": "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+        "modules": [
+          "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+          "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+          "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+          "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+          "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+          "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+          "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch"
+        ]
+      },
+      "layer": 6,
+      "message": "fresh leanchecker --fresh and per-module stock-kernel replay passed for every problem module",
+      "name": "fresh-stock-kernel-replay",
+      "passed": true
+    },
+    {
+      "details": {
+        "receipt_file": "VERIFICATION_RECEIPT.json"
+      },
+      "layer": 7,
+      "message": "all gates passed; receipt is written only after hash, boundary, clean build, kernel, audit, nonce, and replay checks",
+      "name": "deterministic-receipt",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "platform": {
+    "machine": "AMD64",
+    "python_version": "3.13.0",
+    "release": "11",
+    "system": "Windows"
+  },
+  "problem": {
+    "dir": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\LiuMdsEvenAll",
+    "dir_relative": "MathsConjectures/Problems/LiuMdsEvenAll",
+    "project_root": "D:\\ai-dev-asus\\maths-conjectures\\lean"
+  },
+  "receipt_path": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\LiuMdsEvenAll\\VERIFICATION_RECEIPT.json",
+  "schema_version": 2,
+  "sources": {
+    "audit_modules": [
+      "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+      "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+      "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+      "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+      "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+      "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+      "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch"
+    ],
+    "external_imports": [],
+    "files": [
+      {
+        "bytes": 50290,
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+        "path": "MathsConjectures/Problems/LiuMdsEvenAll/FieldAlgebra.lean",
+        "reachable_from_proof": true,
+        "sha256": "d9b704bd85f6291fd6747e9cc38738698583d7801fee26c03b7e3b7ab051efd5"
+      },
+      {
+        "bytes": 28248,
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+        "path": "MathsConjectures/Problems/LiuMdsEvenAll/FieldTransport.lean",
+        "reachable_from_proof": true,
+        "sha256": "e074053ee2c51bf4c64f6acbf7b511beb133d822270de1ab217066e82cd88401"
+      },
+      {
+        "bytes": 1264,
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+        "path": "MathsConjectures/Problems/LiuMdsEvenAll/Proof.lean",
+        "reachable_from_proof": true,
+        "sha256": "a5a4d3d423fed0d4ef09c09115946f77554810aea2ad023397cb700f4b9f02b5"
+      },
+      {
+        "bytes": 24217,
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+        "path": "MathsConjectures/Problems/LiuMdsEvenAll/SmallCerts.lean",
+        "reachable_from_proof": true,
+        "sha256": "c4dcde1fa752d0d3534ca3ea0f3bbf0854805eae54693e4c4b8b9b7c6e759d00"
+      },
+      {
+        "bytes": 56721,
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+        "path": "MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean",
+        "reachable_from_proof": true,
+        "sha256": "b49b8f7da51f6a2a1047d4a6b23f718086faa30c994cca8b2ec8e610303a3949"
+      },
+      {
+        "bytes": 3720,
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "path": "MathsConjectures/Problems/LiuMdsEvenAll/Spec.lean",
+        "reachable_from_proof": true,
+        "sha256": "dbb3e15c6b5e479af7b3cf161e02c3f83f54ba3ed9b4258a2d5d9ef862a1b94a"
+      },
+      {
+        "bytes": 19429,
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch",
+        "path": "MathsConjectures/Problems/LiuMdsEvenAll/TranslationBranch.lean",
+        "reachable_from_proof": true,
+        "sha256": "0bc7faef6cae2e55d82775a2a9cade0b5bd23ece8cbe96c7cdd931b90d48a2c9"
+      }
+    ],
+    "local_edges": [
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/FieldAlgebra.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/FieldTransport.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/FieldTransport.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/FieldAlgebra.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/Proof.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/Proof.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/TranslationBranch.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/Proof.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/SmallCerts.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/Proof.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/SmallCerts.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/SmallCerts.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/FieldAlgebra.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/SmallCerts.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/FieldTransport.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/FieldAlgebra.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/SmallImpossibility.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/FieldTransport.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/TranslationBranch.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiuMdsEvenAll/TranslationBranch.lean",
+        "module": "MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra",
+        "to": "MathsConjectures/Problems/LiuMdsEvenAll/FieldAlgebra.lean"
+      }
+    ],
+    "proof_module": "MathsConjectures.Problems.LiuMdsEvenAll.Proof",
+    "spec_module": "MathsConjectures.Problems.LiuMdsEvenAll.Spec"
+  },
+  "spec_lock": {
+    "allowed_external_prefixes": [
+      "Init",
+      "Std"
+    ],
+    "hashes": {
+      "Spec.lean": "dbb3e15c6b5e479af7b3cf161e02c3f83f54ba3ed9b4258a2d5d9ef862a1b94a",
+      "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+      "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "mode": "prove",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\LiuMdsEvenAll.lock.json",
+    "source": "Liu, arXiv:2611.30048v1 (Nov 2026), Conjecture 1 complete even-q classification (all q = 2^m >= 4)"
+  },
+  "toolchain": {
+    "pin": "leanprover/lean4:v4.35.0"
+  },
+  "tools": {
+    "actual": {
+      "lake": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    },
+    "elan_bin": "C:\\Users\\hemant\\.elan\\bin",
+    "shims": {
+      "elan": "C:\\Users\\hemant\\.elan\\bin\\elan.exe",
+      "lake": "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    }
+  },
+  "verdict": "PROVED",
+  "verifier": {
+    "name": "verify_lean.py",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\scripts\\verify_lean.py"
+  }
+}
