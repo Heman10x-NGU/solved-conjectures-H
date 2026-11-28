@@ -1,0 +1,362 @@
+{
+  "build": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\project",
+      "duration_seconds": 2.429,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 127,
+        "text": "✔ [3/3] Built MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof (2.3s)\nBuild completed successfully (3 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "isolated_project_was": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\project",
+    "spec_command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\project",
+      "duration_seconds": 1.162,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 127,
+        "text": "✔ [2/2] Built MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec (947ms)\nBuild completed successfully (2 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "spec_olean_sha256": "5700309ffd7d3d8124db47982ff4329aad6f941b1d19c080bff48289b7ec38cf"
+  },
+  "claim": "disprove",
+  "completed_at": "2026-11-27T11:30:54Z",
+  "errors": [],
+  "generated_at": "2026-11-27T11:29:35Z",
+  "harness": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "env",
+        "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+        "-DwarningAsError=true",
+        "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\harness\\_VerifyHarness.lean"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\lean.exe -DwarningAsError=true C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\harness\\_VerifyHarness.lean",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\project",
+      "duration_seconds": 2.178,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 445,
+        "text": "VERIFIER_VERDICT {\"audit_modules\":[\"MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof\",\"MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec\"],\"axioms\":[\"propext\",\"Quot.sound\"],\"claim\":\"disprove\",\"endpoint\":\"Proof.resolution\",\"nonce\":\"c62c57cbd7516e7acd88d79dba97c2738927b4af0ea3ddc5269d7a82ce001da1\",\"owned_constants\":294,\"owned_theorems\":204,\"passed\":true,\"reachable_constants\":2006,\"statement\":\"Spec.Statement\"}\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "kernel_binding": "theorem _kernel_bound : ¬ Spec.Statement := Proof.resolution",
+    "sha256": "16544632c5cbe987faae9b633e16d2e7bdf69ffbd7b663d2ab890f3c97bdad19",
+    "verdict": {
+      "audit_modules": [
+        "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+        "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "claim": "disprove",
+      "endpoint": "Proof.resolution",
+      "nonce": "c62c57cbd7516e7acd88d79dba97c2738927b4af0ea3ddc5269d7a82ce001da1",
+      "owned_constants": 294,
+      "owned_theorems": 204,
+      "passed": true,
+      "reachable_constants": 2006,
+      "statement": "Spec.Statement"
+    }
+  },
+  "kernel_replay": {
+    "checker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "--fresh",
+          "-v",
+          "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe --fresh -v MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\project",
+        "duration_seconds": 67.369,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 90,
+          "text": "replaying MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof with --fresh\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\project",
+        "duration_seconds": 3.183,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 77,
+          "text": "replaying MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-i19M25\\maths-conjectures-verify-h3e8orhb\\project",
+        "duration_seconds": 2.531,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 76,
+          "text": "replaying MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      }
+    ],
+    "fresh_module": "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+    "modules": [
+      "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+      "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+    ],
+    "status": "completed"
+  },
+  "layers": [
+    {
+      "details": {
+        "hashes": {
+          "Spec.lean": "11c8552b7feabbd2ff8f117f23ba9224c4ce2b7336394fac19019abe81af629a",
+          "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+          "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lock_path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\BayesianSecurityInterchangeability.lock.json"
+      },
+      "layer": 1,
+      "message": "Spec.lean, lakefile.toml, and lean-toolchain match their locked SHA-256 hashes exactly",
+      "name": "spec-hash-lock",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_modules": [
+          "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+          "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+        ],
+        "external_imports": [],
+        "files_scanned": 2
+      },
+      "layer": 2,
+      "message": "proof source closure scanned; no forbidden elaboration, environment mutation, path traversal, shadowing, or out-of-problem import",
+      "name": "import-and-source-boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "proof_duration_seconds": 2.429,
+        "spec_duration_seconds": 1.162,
+        "spec_olean_sha256": "5700309ffd7d3d8124db47982ff4329aad6f941b1d19c080bff48289b7ec38cf"
+      },
+      "layer": 3,
+      "message": "Spec built and .olean-hashed before Proof; Spec.olean remained byte-identical after Proof build",
+      "name": "clean-isolated-build",
+      "passed": true
+    },
+    {
+      "details": {
+        "claim": "disprove"
+      },
+      "layer": 4,
+      "message": "Lean kernel accepted exact definitional binding of Proof.resolution to the locked statement polarity",
+      "name": "kernel-type-binding",
+      "passed": true
+    },
+    {
+      "details": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "owned_constants": 294,
+        "owned_theorems": 204,
+        "reachable_constants": 2006
+      },
+      "layer": 5,
+      "message": "transitive closure and all problem-owned constants use only standard logical axioms and no unsafe/partial/opaque/compiler bypasses",
+      "name": "axiom-and-environment-audit",
+      "passed": true
+    },
+    {
+      "details": {
+        "checker_available": true,
+        "fresh_module": "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+        "modules": [
+          "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+          "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+        ]
+      },
+      "layer": 6,
+      "message": "fresh leanchecker --fresh and per-module stock-kernel replay passed for every problem module",
+      "name": "fresh-stock-kernel-replay",
+      "passed": true
+    },
+    {
+      "details": {
+        "receipt_file": "VERIFICATION_RECEIPT.json"
+      },
+      "layer": 7,
+      "message": "all gates passed; receipt is written only after hash, boundary, clean build, kernel, audit, nonce, and replay checks",
+      "name": "deterministic-receipt",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "platform": {
+    "machine": "AMD64",
+    "python_version": "3.13.0",
+    "release": "11",
+    "system": "Windows"
+  },
+  "problem": {
+    "dir": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\BayesianSecurityInterchangeability",
+    "dir_relative": "MathsConjectures/Problems/BayesianSecurityInterchangeability",
+    "project_root": "D:\\ai-dev-asus\\maths-conjectures\\lean"
+  },
+  "receipt_path": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\BayesianSecurityInterchangeability\\VERIFICATION_RECEIPT.json",
+  "schema_version": 2,
+  "sources": {
+    "audit_modules": [
+      "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+      "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+    ],
+    "external_imports": [],
+    "files": [
+      {
+        "bytes": 42502,
+        "module": "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+        "path": "MathsConjectures/Problems/BayesianSecurityInterchangeability/Proof.lean",
+        "reachable_from_proof": true,
+        "sha256": "52bbd03467b6669cdb625cbf2bc64c2446b7ca7394429200faea3ad4ba4f8fb8"
+      },
+      {
+        "bytes": 5680,
+        "module": "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec",
+        "path": "MathsConjectures/Problems/BayesianSecurityInterchangeability/Spec.lean",
+        "reachable_from_proof": true,
+        "sha256": "11c8552b7feabbd2ff8f117f23ba9224c4ce2b7336394fac19019abe81af629a"
+      }
+    ],
+    "local_edges": [
+      {
+        "from": "MathsConjectures/Problems/BayesianSecurityInterchangeability/Proof.lean",
+        "module": "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec",
+        "to": "MathsConjectures/Problems/BayesianSecurityInterchangeability/Spec.lean"
+      }
+    ],
+    "proof_module": "MathsConjectures.Problems.BayesianSecurityInterchangeability.Proof",
+    "spec_module": "MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec"
+  },
+  "spec_lock": {
+    "allowed_external_prefixes": [
+      "Init",
+      "Std"
+    ],
+    "hashes": {
+      "Spec.lean": "11c8552b7feabbd2ff8f117f23ba9224c4ce2b7336394fac19019abe81af629a",
+      "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+      "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "mode": "disprove",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\BayesianSecurityInterchangeability.lock.json",
+    "source": "Li-Conitzer-Korzhyk (IJCAI 2016 / arXiv:1602.01896), Theorem 2"
+  },
+  "toolchain": {
+    "pin": "leanprover/lean4:v4.35.0"
+  },
+  "tools": {
+    "actual": {
+      "lake": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    },
+    "elan_bin": "C:\\Users\\hemant\\.elan\\bin",
+    "shims": {
+      "elan": "C:\\Users\\hemant\\.elan\\bin\\elan.exe",
+      "lake": "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    }
+  },
+  "verdict": "DISPROVED",
+  "verifier": {
+    "name": "verify_lean.py",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\scripts\\verify_lean.py"
+  }
+}

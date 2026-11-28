@@ -39,6 +39,7 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
 | **03** | [**Self-Orthogonal `[q+2, 3, q]` MDS Codes — Complete Even-`q` Classification**](problems/04-liu-mds-even-all/)<br><sub>Shu Liu (`arXiv:2611.30048v1`, Conjecture 1)</sub> | **`Disproved + Classified`** | Proves `HasCode (2ᵐ) K ↔ 4 ≤ m` for every even `q = 2ᵐ ≥ 4` and every `F2Field (2ᵐ)`: holds at `q = 4, 8` (quadratic annihilators), fails for all `q ≥ 16` (Subiaco + translation hyperovals). | [Paper](problems/04-liu-mds-even-all/paper.pdf) · [Lean](problems/04-liu-mds-even-all/lean/) · [Verify](problems/04-liu-mds-even-all/verify.py) | `Lean 4.35` · `606 thms` · `34.8s` · `leanchecker --fresh` |
 | **04** | [**Board Game Parking Functions — Universal Motzkin Formula**](problems/05-board-game-parking-52/)<br><sub>Clifton, Harris & Khaqan (`arXiv:2611.29890v1`, Question 5.2)</sub> | **`Proved`** | Proves unconditionally for every `k ∈ ℕ` and `n > k` that `|Out_B⁻¹(1..k, n..k+1)|` is an explicit finite integer linear combination of shifted Motzkin numbers via Catalan–Ballot recurrence and block-deletion bijection. | [Paper](problems/05-board-game-parking-52/paper.pdf) · [Lean](problems/05-board-game-parking-52/lean/) · [Verify](problems/05-board-game-parking-52/verify.py) | `Lean 4.35` · `1,601 thms` · `leanchecker --fresh` |
 | **05** | [**Coons's `ℓ`-ary Partition Problem — Adjacent `lim inf` Collapse**](problems/08-coons-liminf-counterexample/)<br><sub>Michael Coons (`arXiv:2611.08109v1`, Section 3)</sub> | **`Disproved`** | Proves at radix `ℓ = 4` with adjacent digit caps `8` and `9` that both lower logarithmic growth exponents equal `1/2` (`b_{4,8}(4ᵗ-1) = b_{4,9}(4ᵗ-1) = 2^(t-1)` and `n ≤ 16·b_{4,8}(n)²`), disproving universal strict `lim inf` separation. | [Paper](problems/08-coons-liminf-counterexample/paper.pdf) · [Lean](problems/08-coons-liminf-counterexample/lean/) · [Verify](problems/08-coons-liminf-counterexample/verify.py) | `Lean 4.35` · `172 thms` · `5.98s` · `leanchecker --fresh` |
+| **06** | [**Bayesian Security Games — Equilibrium Interchangeability & Convexity**](problems/02-bayesian-security-interchangeability/)<br><sub>Li, Conitzer & Korzhyk (IJCAI 2016 / `arXiv:1602.01896`, Theorem 2) · Attr: Conitzer (`arXiv:2610.08796`)</sub> | **`Disproved`** | Explicit `3×3` uniform-prior integer-payoff counterexample refuting Nash equilibrium interchangeability and proving the Bayes–Nash defender coverage set is non-convex (constructive `[propext, Quot.sound]` only). | [Paper](problems/02-bayesian-security-interchangeability/paper.pdf) · [Lean](problems/02-bayesian-security-interchangeability/lean/) · [Verify](problems/02-bayesian-security-interchangeability/verify.py) | `Lean 4.35` · `204 thms` · `1.01s` · `leanchecker --fresh` |
 
 ---
 
@@ -86,11 +87,11 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
       <strong>05 · Coons's <code>ℓ</code>-ary Partition <code>lim inf</code> Disproof (arXiv:2611.08109)</strong> — At base <code>4</code> with digit caps <code>8</code> and <code>9</code>, upper exponents diverge while both <code>lim inf</code> exponents collapse to <code>1/2</code>.
     </td>
     <td width="50%" valign="top">
-      <a href="problems/08-coons-liminf-counterexample/paper.pdf">
-        <img src="problems/08-coons-liminf-counterexample/paper_page1.png" alt="Coons lim inf Disproof Paper Page 1" width="100%"/>
+      <a href="problems/02-bayesian-security-interchangeability/README.md">
+        <img src="problems/02-bayesian-security-interchangeability/visual.png" alt="Bayesian Security Interchangeability and Non-Convexity Disproof" width="100%"/>
       </a>
       <br/>
-      <strong>05 · 2-Page Formal Paper</strong> — Real-free rational-separator disproof at positive exponent <code>1/2</code> (pure <code>Init</code>, 614 lines, 5.98s build).
+      <strong>06 · Bayesian Security Games Disproof (IJCAI 2016)</strong> — Explicit <code>3×3</code> uniform-prior counterexample refuting Nash equilibrium interchangeability and proving non-convexity of the BNE defender coverage set.
     </td>
   </tr>
 </table>
