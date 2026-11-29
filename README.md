@@ -40,6 +40,7 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
 | **04** | [**Board Game Parking Functions — Universal Motzkin Formula**](problems/05-board-game-parking-52/)<br><sub>Clifton, Harris & Khaqan (`arXiv:2611.29890v1`, Question 5.2)</sub> | **`Proved`** | Proves unconditionally for every `k ∈ ℕ` and `n > k` that `|Out_B⁻¹(1..k, n..k+1)|` is an explicit finite integer linear combination of shifted Motzkin numbers via Catalan–Ballot recurrence and block-deletion bijection. | [Paper](problems/05-board-game-parking-52/paper.pdf) · [Lean](problems/05-board-game-parking-52/lean/) · [Verify](problems/05-board-game-parking-52/verify.py) | `Lean 4.35` · `1,601 thms` · `leanchecker --fresh` |
 | **05** | [**Coons's `ℓ`-ary Partition Problem — Adjacent `lim inf` Collapse**](problems/08-coons-liminf-counterexample/)<br><sub>Michael Coons (`arXiv:2611.08109v1`, Section 3)</sub> | **`Disproved`** | Proves at radix `ℓ = 4` with adjacent digit caps `8` and `9` that both lower logarithmic growth exponents equal `1/2` (`b_{4,8}(4ᵗ-1) = b_{4,9}(4ᵗ-1) = 2^(t-1)` and `n ≤ 16·b_{4,8}(n)²`), disproving universal strict `lim inf` separation. | [Paper](problems/08-coons-liminf-counterexample/paper.pdf) · [Lean](problems/08-coons-liminf-counterexample/lean/) · [Verify](problems/08-coons-liminf-counterexample/verify.py) | `Lean 4.35` · `172 thms` · `5.98s` · `leanchecker --fresh` |
 | **06** | [**Bayesian Security Games — Equilibrium Interchangeability & Convexity**](problems/02-bayesian-security-interchangeability/)<br><sub>Li, Conitzer & Korzhyk (IJCAI 2016 / `arXiv:1602.01896`, Theorem 2) · Attr: Conitzer (`arXiv:2610.08796`)</sub> | **`Disproved`** | Explicit `3×3` uniform-prior integer-payoff counterexample refuting Nash equilibrium interchangeability and proving the Bayes–Nash defender coverage set is non-convex (constructive `[propext, Quot.sound]` only). | [Paper](problems/02-bayesian-security-interchangeability/paper.pdf) · [Lean](problems/02-bayesian-security-interchangeability/lean/) · [Verify](problems/02-bayesian-security-interchangeability/verify.py) | `Lean 4.35` · `204 thms` · `1.01s` · `leanchecker --fresh` |
+| **07** | [**Unit Quaternion Sequences — Sam Blake Conjecture 5.2**](problems/09-blake-quaternion-5-2/)<br><sub>Sam Blake (`arXiv:2611.19627v1`, Conjecture 5.2)</sub> | **`Proved`** | Proves no sequence of length `M ≥ 2` over `Q₈ = {±1, ±i, ±j, ±k}` has noncentral type `±i, ±j, ±k` via a 5-line lag-1 parity obstruction using `Q₈ → Q₈/{±1} ≅ 𝔽₂²` (constructive `[propext, Quot.sound]` only). | [Paper](problems/09-blake-quaternion-5-2/paper.pdf) · [Lean](problems/09-blake-quaternion-5-2/lean/) · [Verify](problems/09-blake-quaternion-5-2/verify.py) | `Lean 4.35` · `32 thms` · `3.64s` · `leanchecker --fresh` |
 
 ---
 
@@ -92,6 +93,22 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
       </a>
       <br/>
       <strong>06 · Bayesian Security Games Disproof (IJCAI 2016)</strong> — Explicit <code>3×3</code> uniform-prior counterexample refuting Nash equilibrium interchangeability and proving non-convexity of the BNE defender coverage set.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="problems/09-blake-quaternion-5-2/README.md">
+        <img src="problems/09-blake-quaternion-5-2/visual.png" alt="Lag-1 Parity Obstruction Proving Blake Conjecture 5.2" width="100%"/>
+      </a>
+      <br/>
+      <strong>07 · Unit Quaternion Sequences (arXiv:2611.19627, Conj. 5.2)</strong> — Five-line lag-1 parity obstruction via <code>Q₈ → Q₈/{±1} ≅ 𝔽₂²</code> ruling out every noncentral twist for all <code>M ≥ 2</code>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="problems/09-blake-quaternion-5-2/paper.pdf">
+        <img src="problems/09-blake-quaternion-5-2/paper_page1.png" alt="Blake Conjecture 5.2 Paper Page 1" width="100%"/>
+      </a>
+      <br/>
+      <strong>07 · 2-Page Formal Paper</strong> — Constructive 62-line Lean 4.35 proof (<code>[propext, Quot.sound]</code> only, zero <code>Classical.choice</code>, 3.64s build).
     </td>
   </tr>
 </table>

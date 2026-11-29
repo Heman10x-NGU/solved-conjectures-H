@@ -1,0 +1,366 @@
+{
+  "build": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.BlakeQuaternion5_2.Proof"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\project",
+      "duration_seconds": 2.109,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 111,
+        "text": "✔ [3/3] Built MathsConjectures.Problems.BlakeQuaternion5_2.Proof (1.9s)\nBuild completed successfully (3 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "isolated_project_was": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\project",
+    "spec_command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.BlakeQuaternion5_2.Spec",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\project",
+      "duration_seconds": 2.157,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 110,
+        "text": "✔ [2/2] Built MathsConjectures.Problems.BlakeQuaternion5_2.Spec (1.9s)\nBuild completed successfully (2 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "spec_olean_sha256": "4b9abfd1e35a1a36c73286386327a4e0fc86948f3003fe5f2f16784fea550522"
+  },
+  "claim": "prove",
+  "completed_at": "2026-11-26T23:31:12Z",
+  "errors": [],
+  "generated_at": "2026-11-26T23:28:34Z",
+  "harness": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "env",
+        "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+        "-DwarningAsError=true",
+        "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\harness\\_VerifyHarness.lean"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\lean.exe -DwarningAsError=true C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\harness\\_VerifyHarness.lean",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\project",
+      "duration_seconds": 3.687,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 408,
+        "text": "VERIFIER_VERDICT {\"audit_modules\":[\"MathsConjectures.Problems.BlakeQuaternion5_2.Proof\",\"MathsConjectures.Problems.BlakeQuaternion5_2.Spec\"],\"axioms\":[\"propext\",\"Quot.sound\"],\"claim\":\"prove\",\"endpoint\":\"Proof.resolution\",\"nonce\":\"906cc83acc28a672ed40180b94f50457267c01c09be95120952b4f5c11ffb76c\",\"owned_constants\":94,\"owned_theorems\":32,\"passed\":true,\"reachable_constants\":1670,\"statement\":\"Spec.Statement\"}\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "kernel_binding": "theorem _kernel_bound : Spec.Statement := Proof.resolution",
+    "sha256": "9284607b5f803de03d76b3c149353f566ebc16b3f06f733645c43b81eb61613c",
+    "verdict": {
+      "audit_modules": [
+        "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+        "MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "claim": "prove",
+      "endpoint": "Proof.resolution",
+      "nonce": "906cc83acc28a672ed40180b94f50457267c01c09be95120952b4f5c11ffb76c",
+      "owned_constants": 94,
+      "owned_theorems": 32,
+      "passed": true,
+      "reachable_constants": 1670,
+      "statement": "Spec.Statement"
+    }
+  },
+  "kernel_replay": {
+    "checker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "--fresh",
+          "-v",
+          "MathsConjectures.Problems.BlakeQuaternion5_2.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe --fresh -v MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\project",
+        "duration_seconds": 140.825,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 74,
+          "text": "replaying MathsConjectures.Problems.BlakeQuaternion5_2.Proof with --fresh\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BlakeQuaternion5_2.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\project",
+        "duration_seconds": 3.724,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 61,
+          "text": "replaying MathsConjectures.Problems.BlakeQuaternion5_2.Proof\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.BlakeQuaternion5_2.Spec",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\ac0a3dfd6ddd\\run-VMScIZ\\maths-conjectures-verify-fa6cl4fd\\project",
+        "duration_seconds": 5.061,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 60,
+          "text": "replaying MathsConjectures.Problems.BlakeQuaternion5_2.Spec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      }
+    ],
+    "fresh_module": "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+    "modules": [
+      "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+      "MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+    ],
+    "status": "completed"
+  },
+  "layers": [
+    {
+      "details": {
+        "hashes": {
+          "Spec.lean": "a38be96150e50b429529f106d4ced0bea71d30389c0603734164eb99fdb4ae4b",
+          "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+          "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lock_path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\BlakeQuaternion5_2.lock.json"
+      },
+      "layer": 1,
+      "message": "Spec.lean, lakefile.toml, and lean-toolchain match their locked SHA-256 hashes exactly",
+      "name": "spec-hash-lock",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_modules": [
+          "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+          "MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+        ],
+        "external_imports": [
+          "Std"
+        ],
+        "files_scanned": 2
+      },
+      "layer": 2,
+      "message": "proof source closure scanned; no forbidden elaboration, environment mutation, path traversal, shadowing, or out-of-problem import",
+      "name": "import-and-source-boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "proof_duration_seconds": 2.109,
+        "spec_duration_seconds": 2.157,
+        "spec_olean_sha256": "4b9abfd1e35a1a36c73286386327a4e0fc86948f3003fe5f2f16784fea550522"
+      },
+      "layer": 3,
+      "message": "Spec built and .olean-hashed before Proof; Spec.olean remained byte-identical after Proof build",
+      "name": "clean-isolated-build",
+      "passed": true
+    },
+    {
+      "details": {
+        "claim": "prove"
+      },
+      "layer": 4,
+      "message": "Lean kernel accepted exact definitional binding of Proof.resolution to the locked statement polarity",
+      "name": "kernel-type-binding",
+      "passed": true
+    },
+    {
+      "details": {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "owned_constants": 94,
+        "owned_theorems": 32,
+        "reachable_constants": 1670
+      },
+      "layer": 5,
+      "message": "transitive closure and all problem-owned constants use only standard logical axioms and no unsafe/partial/opaque/compiler bypasses",
+      "name": "axiom-and-environment-audit",
+      "passed": true
+    },
+    {
+      "details": {
+        "checker_available": true,
+        "fresh_module": "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+        "modules": [
+          "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+          "MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+        ]
+      },
+      "layer": 6,
+      "message": "fresh leanchecker --fresh and per-module stock-kernel replay passed for every problem module",
+      "name": "fresh-stock-kernel-replay",
+      "passed": true
+    },
+    {
+      "details": {
+        "receipt_file": "VERIFICATION_RECEIPT.json"
+      },
+      "layer": 7,
+      "message": "all gates passed; receipt is written only after hash, boundary, clean build, kernel, audit, nonce, and replay checks",
+      "name": "deterministic-receipt",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "platform": {
+    "machine": "AMD64",
+    "python_version": "3.13.0",
+    "release": "11",
+    "system": "Windows"
+  },
+  "problem": {
+    "dir": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\BlakeQuaternion5_2",
+    "dir_relative": "MathsConjectures/Problems/BlakeQuaternion5_2",
+    "project_root": "D:\\ai-dev-asus\\maths-conjectures\\lean"
+  },
+  "receipt_path": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\BlakeQuaternion5_2\\VERIFICATION_RECEIPT.json",
+  "schema_version": 2,
+  "sources": {
+    "audit_modules": [
+      "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+      "MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+    ],
+    "external_imports": [
+      "Std"
+    ],
+    "files": [
+      {
+        "bytes": 2209,
+        "module": "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+        "path": "MathsConjectures/Problems/BlakeQuaternion5_2/Proof.lean",
+        "reachable_from_proof": true,
+        "sha256": "a78b6e5b0a82ee20d66979a4d99239e2a16539b82c936a81317a7925187b8544"
+      },
+      {
+        "bytes": 3145,
+        "module": "MathsConjectures.Problems.BlakeQuaternion5_2.Spec",
+        "path": "MathsConjectures/Problems/BlakeQuaternion5_2/Spec.lean",
+        "reachable_from_proof": true,
+        "sha256": "a38be96150e50b429529f106d4ced0bea71d30389c0603734164eb99fdb4ae4b"
+      }
+    ],
+    "local_edges": [
+      {
+        "from": "MathsConjectures/Problems/BlakeQuaternion5_2/Proof.lean",
+        "module": "MathsConjectures.Problems.BlakeQuaternion5_2.Spec",
+        "to": "MathsConjectures/Problems/BlakeQuaternion5_2/Spec.lean"
+      }
+    ],
+    "proof_module": "MathsConjectures.Problems.BlakeQuaternion5_2.Proof",
+    "spec_module": "MathsConjectures.Problems.BlakeQuaternion5_2.Spec"
+  },
+  "spec_lock": {
+    "allowed_external_prefixes": [
+      "Init",
+      "Std"
+    ],
+    "hashes": {
+      "Spec.lean": "a38be96150e50b429529f106d4ced0bea71d30389c0603734164eb99fdb4ae4b",
+      "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+      "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "mode": "prove",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\BlakeQuaternion5_2.lock.json",
+    "source": "Sam Blake, arXiv:2611.19627v1 (14 Nov 2026), Conjecture 5.2"
+  },
+  "toolchain": {
+    "pin": "leanprover/lean4:v4.35.0"
+  },
+  "tools": {
+    "actual": {
+      "lake": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    },
+    "elan_bin": "C:\\Users\\hemant\\.elan\\bin",
+    "shims": {
+      "elan": "C:\\Users\\hemant\\.elan\\bin\\elan.exe",
+      "lake": "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    }
+  },
+  "verdict": "PROVED",
+  "verifier": {
+    "name": "verify_lean.py",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\scripts\\verify_lean.py"
+  }
+}
