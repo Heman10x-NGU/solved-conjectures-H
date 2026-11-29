@@ -41,6 +41,7 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
 | **05** | [**Coons's `ℓ`-ary Partition Problem — Adjacent `lim inf` Collapse**](problems/08-coons-liminf-counterexample/)<br><sub>Michael Coons (`arXiv:2611.08109v1`, Section 3)</sub> | **`Disproved`** | Proves at radix `ℓ = 4` with adjacent digit caps `8` and `9` that both lower logarithmic growth exponents equal `1/2` (`b_{4,8}(4ᵗ-1) = b_{4,9}(4ᵗ-1) = 2^(t-1)` and `n ≤ 16·b_{4,8}(n)²`), disproving universal strict `lim inf` separation. | [Paper](problems/08-coons-liminf-counterexample/paper.pdf) · [Lean](problems/08-coons-liminf-counterexample/lean/) · [Verify](problems/08-coons-liminf-counterexample/verify.py) | `Lean 4.35` · `172 thms` · `5.98s` · `leanchecker --fresh` |
 | **06** | [**Bayesian Security Games — Equilibrium Interchangeability & Convexity**](problems/02-bayesian-security-interchangeability/)<br><sub>Li, Conitzer & Korzhyk (IJCAI 2016 / `arXiv:1602.01896`, Theorem 2) · Attr: Conitzer (`arXiv:2610.08796`)</sub> | **`Disproved`** | Explicit `3×3` uniform-prior integer-payoff counterexample refuting Nash equilibrium interchangeability and proving the Bayes–Nash defender coverage set is non-convex (constructive `[propext, Quot.sound]` only). | [Paper](problems/02-bayesian-security-interchangeability/paper.pdf) · [Lean](problems/02-bayesian-security-interchangeability/lean/) · [Verify](problems/02-bayesian-security-interchangeability/verify.py) | `Lean 4.35` · `204 thms` · `1.01s` · `leanchecker --fresh` |
 | **07** | [**Unit Quaternion Sequences — Sam Blake Conjecture 5.2**](problems/09-blake-quaternion-5-2/)<br><sub>Sam Blake (`arXiv:2611.19627v1`, Conjecture 5.2)</sub> | **`Proved`** | Proves no sequence of length `M ≥ 2` over `Q₈ = {±1, ±i, ±j, ±k}` has noncentral type `±i, ±j, ±k` via a 5-line lag-1 parity obstruction using `Q₈ → Q₈/{±1} ≅ 𝔽₂²` (constructive `[propext, Quot.sound]` only). | [Paper](problems/09-blake-quaternion-5-2/paper.pdf) · [Lean](problems/09-blake-quaternion-5-2/lean/) · [Verify](problems/09-blake-quaternion-5-2/verify.py) | `Lean 4.35` · `32 thms` · `3.64s` · `leanchecker --fresh` |
+| **08** | [**Misère Quaternary Game `0.3122` — Kai Liang Conjecture 4.1**](problems/07-liang-quaternary-41/)<br><sub>Kai Liang (`arXiv:2611.29198v1`, Conjecture 4.1)</sub> | **`Disproved + Repaired`** | Disproves the 98-state four-heap rule via `(2,2,2,7)` (`N`) vs. `(2,2,2,14)` (`P`), and proves the exact sharp threshold `ClassifiedFrom(k) ↔ 3 ≤ k` via period-7 folding and `5,184` kernel-checked transfer equations. | [Paper](problems/07-liang-quaternary-41/paper.pdf) · [Lean](problems/07-liang-quaternary-41/lean/) · [Verify](problems/07-liang-quaternary-41/verify.py) | `Lean 4.35` · `122 thms` · `24.6s` · `leanchecker --fresh` |
 
 ---
 
@@ -104,11 +105,11 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
       <strong>07 · Unit Quaternion Sequences (arXiv:2611.19627, Conj. 5.2)</strong> — Five-line lag-1 parity obstruction via <code>Q₈ → Q₈/{±1} ≅ 𝔽₂²</code> ruling out every noncentral twist for all <code>M ≥ 2</code>.
     </td>
     <td width="50%" valign="top">
-      <a href="problems/09-blake-quaternion-5-2/paper.pdf">
-        <img src="problems/09-blake-quaternion-5-2/paper_page1.png" alt="Blake Conjecture 5.2 Paper Page 1" width="100%"/>
+      <a href="problems/07-liang-quaternary-41/README.md">
+        <img src="problems/07-liang-quaternary-41/visual.png" alt="Misere Quaternary Game 0.3122 Sharp Cutoff k = 3" width="100%"/>
       </a>
       <br/>
-      <strong>07 · 2-Page Formal Paper</strong> — Constructive 62-line Lean 4.35 proof (<code>[propext, Quot.sound]</code> only, zero <code>Classical.choice</code>, 3.64s build).
+      <strong>08 · Misère Quaternary Game <code>0.3122</code> (arXiv:2611.29198, Conj. 4.1)</strong> — Disproved at <code>(2,2,2,7)</code> vs. <code>(2,2,2,14)</code> and sharply repaired: the 98-state rule holds on <code>x, y ≥ k</code> iff <code>k ≥ 3</code>.
     </td>
   </tr>
 </table>

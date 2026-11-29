@@ -1,0 +1,6 @@
+name = "MathsConjectures"
+version = "0.1.0"
+defaultTargets = ["MathsConjectures"]
+
+[[lean_lib]]
+name = "MathsConjectures"

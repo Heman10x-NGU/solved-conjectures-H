@@ -1,0 +1,536 @@
+{
+  "build": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.LiangQuaternary41.Proof"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.LiangQuaternary41.Proof",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+      "duration_seconds": 27.305,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 403,
+        "text": "✔ [3/7] Built MathsConjectures.Problems.LiangQuaternary41.Table (875ms)\n✔ [4/7] Built MathsConjectures.Problems.LiangQuaternary41.Transfer (3.0s)\n✔ [5/7] Built MathsConjectures.Problems.LiangQuaternary41.Certificate (17s)\n✔ [6/7] Built MathsConjectures.Problems.LiangQuaternary41.Game (3.9s)\n✔ [7/7] Built MathsConjectures.Problems.LiangQuaternary41.Proof (999ms)\nBuild completed successfully (7 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1200
+    },
+    "isolated_project_was": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+    "spec_command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.LiangQuaternary41.Spec"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.LiangQuaternary41.Spec",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+      "duration_seconds": 1.034,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 110,
+        "text": "✔ [2/2] Built MathsConjectures.Problems.LiangQuaternary41.Spec (907ms)\nBuild completed successfully (2 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1200
+    },
+    "spec_olean_sha256": "b9fa393599e67067c865d7a4765c43616ee711179473344f32b06ac8a5db8b8b"
+  },
+  "claim": "prove",
+  "completed_at": "2026-11-27T06:49:59Z",
+  "errors": [],
+  "generated_at": "2026-11-27T06:47:26Z",
+  "harness": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "env",
+        "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+        "-DwarningAsError=true",
+        "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\harness\\_VerifyHarness.lean"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\lean.exe -DwarningAsError=true C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\harness\\_VerifyHarness.lean",
+      "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+      "duration_seconds": 4.325,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 643,
+        "text": "VERIFIER_VERDICT {\"audit_modules\":[\"MathsConjectures.Problems.LiangQuaternary41.Certificate\",\"MathsConjectures.Problems.LiangQuaternary41.Game\",\"MathsConjectures.Problems.LiangQuaternary41.Proof\",\"MathsConjectures.Problems.LiangQuaternary41.Spec\",\"MathsConjectures.Problems.LiangQuaternary41.Table\",\"MathsConjectures.Problems.LiangQuaternary41.Transfer\"],\"axioms\":[\"propext\",\"Classical.choice\",\"Quot.sound\"],\"claim\":\"prove\",\"endpoint\":\"Proof.resolution\",\"nonce\":\"c946e2a1d982e04d27db8ac8aab1516dd2aa0f09f4db53494843ba4de87d999e\",\"owned_constants\":151,\"owned_theorems\":122,\"passed\":true,\"reachable_constants\":1999,\"statement\":\"Spec.Statement\"}\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 1200
+    },
+    "kernel_binding": "theorem _kernel_bound : Spec.Statement := Proof.resolution",
+    "sha256": "841edc2dc11464fe99deefbb5a27a3f95163b512bca673228902eda35e56f4c0",
+    "verdict": {
+      "audit_modules": [
+        "MathsConjectures.Problems.LiangQuaternary41.Certificate",
+        "MathsConjectures.Problems.LiangQuaternary41.Game",
+        "MathsConjectures.Problems.LiangQuaternary41.Proof",
+        "MathsConjectures.Problems.LiangQuaternary41.Spec",
+        "MathsConjectures.Problems.LiangQuaternary41.Table",
+        "MathsConjectures.Problems.LiangQuaternary41.Transfer"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim": "prove",
+      "endpoint": "Proof.resolution",
+      "nonce": "c946e2a1d982e04d27db8ac8aab1516dd2aa0f09f4db53494843ba4de87d999e",
+      "owned_constants": 151,
+      "owned_theorems": 122,
+      "passed": true,
+      "reachable_constants": 1999,
+      "statement": "Spec.Statement"
+    }
+  },
+  "kernel_replay": {
+    "checker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "--fresh",
+          "-v",
+          "MathsConjectures.Problems.LiangQuaternary41.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe --fresh -v MathsConjectures.Problems.LiangQuaternary41.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+        "duration_seconds": 86.918,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 73,
+          "text": "replaying MathsConjectures.Problems.LiangQuaternary41.Proof with --fresh\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiangQuaternary41.Certificate"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiangQuaternary41.Certificate",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+        "duration_seconds": 18.749,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 66,
+          "text": "replaying MathsConjectures.Problems.LiangQuaternary41.Certificate\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiangQuaternary41.Game"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiangQuaternary41.Game",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+        "duration_seconds": 3.352,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 59,
+          "text": "replaying MathsConjectures.Problems.LiangQuaternary41.Game\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiangQuaternary41.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiangQuaternary41.Proof",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+        "duration_seconds": 2.772,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 60,
+          "text": "replaying MathsConjectures.Problems.LiangQuaternary41.Proof\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiangQuaternary41.Spec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiangQuaternary41.Spec",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+        "duration_seconds": 2.625,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 59,
+          "text": "replaying MathsConjectures.Problems.LiangQuaternary41.Spec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiangQuaternary41.Table"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiangQuaternary41.Table",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+        "duration_seconds": 2.729,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 60,
+          "text": "replaying MathsConjectures.Problems.LiangQuaternary41.Table\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.LiangQuaternary41.Transfer"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.LiangQuaternary41.Transfer",
+        "cwd": "C:\\Users\\hemant\\.t3\\userdata\\antigravity-tmp\\c6f4ab297057\\run-8nCyna\\maths-conjectures-verify-injj7sun\\project",
+        "duration_seconds": 3.249,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.LiangQuaternary41.Transfer\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 1200
+      }
+    ],
+    "fresh_module": "MathsConjectures.Problems.LiangQuaternary41.Proof",
+    "modules": [
+      "MathsConjectures.Problems.LiangQuaternary41.Certificate",
+      "MathsConjectures.Problems.LiangQuaternary41.Game",
+      "MathsConjectures.Problems.LiangQuaternary41.Proof",
+      "MathsConjectures.Problems.LiangQuaternary41.Spec",
+      "MathsConjectures.Problems.LiangQuaternary41.Table",
+      "MathsConjectures.Problems.LiangQuaternary41.Transfer"
+    ],
+    "status": "completed"
+  },
+  "layers": [
+    {
+      "details": {
+        "hashes": {
+          "Spec.lean": "4f072ab26be56ee0f5eeb228f71550fe0b93badd41b08f20c1c435ec5f95e19b",
+          "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+          "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lock_path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\LiangQuaternary41.lock.json"
+      },
+      "layer": 1,
+      "message": "Spec.lean, lakefile.toml, and lean-toolchain match their locked SHA-256 hashes exactly",
+      "name": "spec-hash-lock",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_modules": [
+          "MathsConjectures.Problems.LiangQuaternary41.Certificate",
+          "MathsConjectures.Problems.LiangQuaternary41.Game",
+          "MathsConjectures.Problems.LiangQuaternary41.Proof",
+          "MathsConjectures.Problems.LiangQuaternary41.Spec",
+          "MathsConjectures.Problems.LiangQuaternary41.Table",
+          "MathsConjectures.Problems.LiangQuaternary41.Transfer"
+        ],
+        "external_imports": [
+          "Init"
+        ],
+        "files_scanned": 6
+      },
+      "layer": 2,
+      "message": "proof source closure scanned; no forbidden elaboration, environment mutation, path traversal, shadowing, or out-of-problem import",
+      "name": "import-and-source-boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "proof_duration_seconds": 27.305,
+        "spec_duration_seconds": 1.034,
+        "spec_olean_sha256": "b9fa393599e67067c865d7a4765c43616ee711179473344f32b06ac8a5db8b8b"
+      },
+      "layer": 3,
+      "message": "Spec built and .olean-hashed before Proof; Spec.olean remained byte-identical after Proof build",
+      "name": "clean-isolated-build",
+      "passed": true
+    },
+    {
+      "details": {
+        "claim": "prove"
+      },
+      "layer": 4,
+      "message": "Lean kernel accepted exact definitional binding of Proof.resolution to the locked statement polarity",
+      "name": "kernel-type-binding",
+      "passed": true
+    },
+    {
+      "details": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "owned_constants": 151,
+        "owned_theorems": 122,
+        "reachable_constants": 1999
+      },
+      "layer": 5,
+      "message": "transitive closure and all problem-owned constants use only standard logical axioms and no unsafe/partial/opaque/compiler bypasses",
+      "name": "axiom-and-environment-audit",
+      "passed": true
+    },
+    {
+      "details": {
+        "checker_available": true,
+        "fresh_module": "MathsConjectures.Problems.LiangQuaternary41.Proof",
+        "modules": [
+          "MathsConjectures.Problems.LiangQuaternary41.Certificate",
+          "MathsConjectures.Problems.LiangQuaternary41.Game",
+          "MathsConjectures.Problems.LiangQuaternary41.Proof",
+          "MathsConjectures.Problems.LiangQuaternary41.Spec",
+          "MathsConjectures.Problems.LiangQuaternary41.Table",
+          "MathsConjectures.Problems.LiangQuaternary41.Transfer"
+        ]
+      },
+      "layer": 6,
+      "message": "fresh leanchecker --fresh and per-module stock-kernel replay passed for every problem module",
+      "name": "fresh-stock-kernel-replay",
+      "passed": true
+    },
+    {
+      "details": {
+        "receipt_file": "VERIFICATION_RECEIPT.json"
+      },
+      "layer": 7,
+      "message": "all gates passed; receipt is written only after hash, boundary, clean build, kernel, audit, nonce, and replay checks",
+      "name": "deterministic-receipt",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "platform": {
+    "machine": "AMD64",
+    "python_version": "3.13.0",
+    "release": "11",
+    "system": "Windows"
+  },
+  "problem": {
+    "dir": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\LiangQuaternary41",
+    "dir_relative": "MathsConjectures/Problems/LiangQuaternary41",
+    "project_root": "D:\\ai-dev-asus\\maths-conjectures\\lean"
+  },
+  "receipt_path": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\LiangQuaternary41\\VERIFICATION_RECEIPT.json",
+  "schema_version": 2,
+  "sources": {
+    "audit_modules": [
+      "MathsConjectures.Problems.LiangQuaternary41.Certificate",
+      "MathsConjectures.Problems.LiangQuaternary41.Game",
+      "MathsConjectures.Problems.LiangQuaternary41.Proof",
+      "MathsConjectures.Problems.LiangQuaternary41.Spec",
+      "MathsConjectures.Problems.LiangQuaternary41.Table",
+      "MathsConjectures.Problems.LiangQuaternary41.Transfer"
+    ],
+    "external_imports": [
+      "Init"
+    ],
+    "files": [
+      {
+        "bytes": 1107,
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Certificate",
+        "path": "MathsConjectures/Problems/LiangQuaternary41/Certificate.lean",
+        "reachable_from_proof": true,
+        "sha256": "577819a125f1e05c77ade9617909990636c2d29d30b52110f1549e029df64c02"
+      },
+      {
+        "bytes": 4335,
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Game",
+        "path": "MathsConjectures/Problems/LiangQuaternary41/Game.lean",
+        "reachable_from_proof": true,
+        "sha256": "01f173cac78dc77a1a64070973f7c898f274a79771d9464ef4be79a91c1a6bfa"
+      },
+      {
+        "bytes": 2321,
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Proof",
+        "path": "MathsConjectures/Problems/LiangQuaternary41/Proof.lean",
+        "reachable_from_proof": true,
+        "sha256": "4377d5ac10cb67f9280f623b62aa86cff48341e348ad0667f3c34573b0723c0b"
+      },
+      {
+        "bytes": 1404,
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Spec",
+        "path": "MathsConjectures/Problems/LiangQuaternary41/Spec.lean",
+        "reachable_from_proof": true,
+        "sha256": "4f072ab26be56ee0f5eeb228f71550fe0b93badd41b08f20c1c435ec5f95e19b"
+      },
+      {
+        "bytes": 1837,
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Table",
+        "path": "MathsConjectures/Problems/LiangQuaternary41/Table.lean",
+        "reachable_from_proof": true,
+        "sha256": "a13a1bf888a20fe22ee3bd8f1ff6e803827ddd90dc1026674f2d6ea4a8941b26"
+      },
+      {
+        "bytes": 3680,
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Transfer",
+        "path": "MathsConjectures/Problems/LiangQuaternary41/Transfer.lean",
+        "reachable_from_proof": true,
+        "sha256": "4fb1c8e580ec52307f53f079a58c21cdfeea33b51f744f4e854f6b6e3702ad1f"
+      }
+    ],
+    "local_edges": [
+      {
+        "from": "MathsConjectures/Problems/LiangQuaternary41/Certificate.lean",
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Transfer",
+        "to": "MathsConjectures/Problems/LiangQuaternary41/Transfer.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiangQuaternary41/Game.lean",
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Certificate",
+        "to": "MathsConjectures/Problems/LiangQuaternary41/Certificate.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiangQuaternary41/Proof.lean",
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Game",
+        "to": "MathsConjectures/Problems/LiangQuaternary41/Game.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiangQuaternary41/Table.lean",
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Spec",
+        "to": "MathsConjectures/Problems/LiangQuaternary41/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/LiangQuaternary41/Transfer.lean",
+        "module": "MathsConjectures.Problems.LiangQuaternary41.Table",
+        "to": "MathsConjectures/Problems/LiangQuaternary41/Table.lean"
+      }
+    ],
+    "proof_module": "MathsConjectures.Problems.LiangQuaternary41.Proof",
+    "spec_module": "MathsConjectures.Problems.LiangQuaternary41.Spec"
+  },
+  "spec_lock": {
+    "allowed_external_prefixes": [
+      "Init",
+      "Std"
+    ],
+    "hashes": {
+      "Spec.lean": "4f072ab26be56ee0f5eeb228f71550fe0b93badd41b08f20c1c435ec5f95e19b",
+      "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+      "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "mode": "prove",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\LiangQuaternary41.lock.json",
+    "source": "arXiv:2611.29198v1, Conjecture 4.1"
+  },
+  "toolchain": {
+    "pin": "leanprover/lean4:v4.35.0"
+  },
+  "tools": {
+    "actual": {
+      "lake": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    },
+    "elan_bin": "C:\\Users\\hemant\\.elan\\bin",
+    "shims": {
+      "elan": "C:\\Users\\hemant\\.elan\\bin\\elan.exe",
+      "lake": "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    }
+  },
+  "verdict": "PROVED",
+  "verifier": {
+    "name": "verify_lean.py",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\scripts\\verify_lean.py"
+  }
+}
