@@ -1,0 +1,809 @@
+{
+  "build": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.PatternMinerB61.Proof"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.PatternMinerB61.Proof",
+      "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+      "duration_seconds": 115.489,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 1948,
+        "text": "✔ [2/10] Built MathsConjectures.Problems.PatternMinerB61.Bruhat (4.2s)\n✔ [3/11] Built MathsConjectures.Problems.PatternMinerB61.HeckeKL (12s)\n⚠ [5/13] Built MathsConjectures.Problems.PatternMinerB61.CertEngine (7.4s)\nwarning: MathsConjectures/Problems/PatternMinerB61/CertEngine.lean:394:45: Variable name `hk` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hk\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nwarning: MathsConjectures/Problems/PatternMinerB61/CertEngine.lean:500:67: Variable name `hj` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hj\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nwarning: MathsConjectures/Problems/PatternMinerB61/CertEngine.lean:2151:5: Variable name `hs` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hs\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n✔ [6/13] Built MathsConjectures.Problems.PatternMinerB61.CertData (7.8s)\n✔ [7/13] Built MathsConjectures.Problems.PatternMinerB61.CertCheck5 (13s)\n✔ [8/13] Built MathsConjectures.Problems.PatternMinerB61.CertCheck4 (9.4s)\n✔ [9/13] Built MathsConjectures.Problems.PatternMinerB61.CertCheck3 (6.3s)\n✔ [10/13] Built MathsConjectures.Problems.PatternMinerB61.CertCheck2 (17s)\n✔ [11/13] Built MathsConjectures.Problems.PatternMinerB61.CertCheck1 (18s)\n✔ [12/13] Built MathsConjectures.Problems.PatternMinerB61.CertCheck0 (13s)\n✔ [13/13] Built MathsConjectures.Problems.PatternMinerB61.Proof (4.6s)\nBuild completed successfully (13 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "isolated_project_was": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+    "spec_command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "build",
+        "+MathsConjectures.Problems.PatternMinerB61.Spec"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe build +MathsConjectures.Problems.PatternMinerB61.Spec",
+      "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+      "duration_seconds": 1.407,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 107,
+        "text": "✔ [2/2] Built MathsConjectures.Problems.PatternMinerB61.Spec (1.3s)\nBuild completed successfully (2 jobs).\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "spec_olean_sha256": "abe8880b37d22952a56148f073edffe91732c9f88127a27764506fc81fe9185b"
+  },
+  "claim": "disprove",
+  "completed_at": "2026-11-27T04:20:41Z",
+  "errors": [],
+  "generated_at": "2026-11-27T04:14:33Z",
+  "harness": {
+    "command": {
+      "argv": [
+        "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+        "env",
+        "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+        "-DwarningAsError=true",
+        "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\harness\\_VerifyHarness.lean"
+      ],
+      "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\lean.exe -DwarningAsError=true C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\harness\\_VerifyHarness.lean",
+      "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+      "duration_seconds": 4.516,
+      "exit_code": 0,
+      "stderr": {
+        "length": 0,
+        "text": "",
+        "truncated": false
+      },
+      "stdout": {
+        "length": 969,
+        "text": "VERIFIER_VERDICT {\"audit_modules\":[\"MathsConjectures.Problems.PatternMinerB61.Bruhat\",\"MathsConjectures.Problems.PatternMinerB61.CertCheck0\",\"MathsConjectures.Problems.PatternMinerB61.CertCheck1\",\"MathsConjectures.Problems.PatternMinerB61.CertCheck2\",\"MathsConjectures.Problems.PatternMinerB61.CertCheck3\",\"MathsConjectures.Problems.PatternMinerB61.CertCheck4\",\"MathsConjectures.Problems.PatternMinerB61.CertCheck5\",\"MathsConjectures.Problems.PatternMinerB61.CertData\",\"MathsConjectures.Problems.PatternMinerB61.CertEngine\",\"MathsConjectures.Problems.PatternMinerB61.HeckeKL\",\"MathsConjectures.Problems.PatternMinerB61.Proof\",\"MathsConjectures.Problems.PatternMinerB61.Spec\"],\"axioms\":[\"propext\",\"Classical.choice\",\"Quot.sound\"],\"claim\":\"disprove\",\"endpoint\":\"Proof.resolution\",\"nonce\":\"d4fe54e7d678e9263e8ef6d11b9530717726e8b5752697774591589ccf802c83\",\"owned_constants\":2941,\"owned_theorems\":1525,\"passed\":true,\"reachable_constants\":6056,\"statement\":\"Spec.Statement\"}\n",
+        "truncated": false
+      },
+      "timed_out": false,
+      "timeout_seconds": 300
+    },
+    "kernel_binding": "theorem _kernel_bound : ¬ Spec.Statement := Proof.resolution",
+    "sha256": "ac1f7ccc7d11e7b2aa9babb6392fe76ad2a0c05e53c7b2e7e2f3fcdeb7b86209",
+    "verdict": {
+      "audit_modules": [
+        "MathsConjectures.Problems.PatternMinerB61.Bruhat",
+        "MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+        "MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+        "MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+        "MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+        "MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+        "MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+        "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "MathsConjectures.Problems.PatternMinerB61.CertEngine",
+        "MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+        "MathsConjectures.Problems.PatternMinerB61.Proof",
+        "MathsConjectures.Problems.PatternMinerB61.Spec"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "claim": "disprove",
+      "endpoint": "Proof.resolution",
+      "nonce": "d4fe54e7d678e9263e8ef6d11b9530717726e8b5752697774591589ccf802c83",
+      "owned_constants": 2941,
+      "owned_theorems": 1525,
+      "passed": true,
+      "reachable_constants": 6056,
+      "statement": "Spec.Statement"
+    }
+  },
+  "kernel_replay": {
+    "checker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+    "commands": [
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "--fresh",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe --fresh -v MathsConjectures.Problems.PatternMinerB61.Proof",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 143.295,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 71,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.Proof with --fresh\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.Bruhat"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.Bruhat",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 4.691,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 59,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.Bruhat\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck0"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 14.173,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertCheck0\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck1"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 16.039,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertCheck1\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck2"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 14.189,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertCheck2\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck3"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 7.058,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertCheck3\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck4"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 9.377,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertCheck4\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck5"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 12.338,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertCheck5\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertData"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertData",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 3.011,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 61,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertData\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.CertEngine"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.CertEngine",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 6.011,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 63,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.CertEngine\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.HeckeKL"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 9.236,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 60,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.HeckeKL\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.Proof"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.Proof",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 3.47,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 58,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.Proof\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      },
+      {
+        "argv": [
+          "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+          "env",
+          "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe",
+          "-v",
+          "MathsConjectures.Problems.PatternMinerB61.Spec"
+        ],
+        "command": "C:\\Users\\hemant\\.elan\\bin\\lake.exe env C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe -v MathsConjectures.Problems.PatternMinerB61.Spec",
+        "cwd": "C:\\Users\\hemant\\AppData\\Local\\Temp\\maths-conjectures-verify-9hxiswxv\\project",
+        "duration_seconds": 2.81,
+        "exit_code": 0,
+        "stderr": {
+          "length": 0,
+          "text": "",
+          "truncated": false
+        },
+        "stdout": {
+          "length": 57,
+          "text": "replaying MathsConjectures.Problems.PatternMinerB61.Spec\n",
+          "truncated": false
+        },
+        "timed_out": false,
+        "timeout_seconds": 300
+      }
+    ],
+    "fresh_module": "MathsConjectures.Problems.PatternMinerB61.Proof",
+    "modules": [
+      "MathsConjectures.Problems.PatternMinerB61.Bruhat",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+      "MathsConjectures.Problems.PatternMinerB61.CertData",
+      "MathsConjectures.Problems.PatternMinerB61.CertEngine",
+      "MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+      "MathsConjectures.Problems.PatternMinerB61.Proof",
+      "MathsConjectures.Problems.PatternMinerB61.Spec"
+    ],
+    "status": "completed"
+  },
+  "layers": [
+    {
+      "details": {
+        "hashes": {
+          "Spec.lean": "00f5debc7ee821366f71e2f0834a7cbc348c580c76f9837e301263315624fc68",
+          "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+          "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "lock_path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\PatternMinerB61.lock.json"
+      },
+      "layer": 1,
+      "message": "Spec.lean, lakefile.toml, and lean-toolchain match their locked SHA-256 hashes exactly",
+      "name": "spec-hash-lock",
+      "passed": true
+    },
+    {
+      "details": {
+        "audit_modules": [
+          "MathsConjectures.Problems.PatternMinerB61.Bruhat",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+          "MathsConjectures.Problems.PatternMinerB61.CertData",
+          "MathsConjectures.Problems.PatternMinerB61.CertEngine",
+          "MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+          "MathsConjectures.Problems.PatternMinerB61.Proof",
+          "MathsConjectures.Problems.PatternMinerB61.Spec"
+        ],
+        "external_imports": [],
+        "files_scanned": 12
+      },
+      "layer": 2,
+      "message": "proof source closure scanned; no forbidden elaboration, environment mutation, path traversal, shadowing, or out-of-problem import",
+      "name": "import-and-source-boundary",
+      "passed": true
+    },
+    {
+      "details": {
+        "proof_duration_seconds": 115.489,
+        "spec_duration_seconds": 1.407,
+        "spec_olean_sha256": "abe8880b37d22952a56148f073edffe91732c9f88127a27764506fc81fe9185b"
+      },
+      "layer": 3,
+      "message": "Spec built and .olean-hashed before Proof; Spec.olean remained byte-identical after Proof build",
+      "name": "clean-isolated-build",
+      "passed": true
+    },
+    {
+      "details": {
+        "claim": "disprove"
+      },
+      "layer": 4,
+      "message": "Lean kernel accepted exact definitional binding of Proof.resolution to the locked statement polarity",
+      "name": "kernel-type-binding",
+      "passed": true
+    },
+    {
+      "details": {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "owned_constants": 2941,
+        "owned_theorems": 1525,
+        "reachable_constants": 6056
+      },
+      "layer": 5,
+      "message": "transitive closure and all problem-owned constants use only standard logical axioms and no unsafe/partial/opaque/compiler bypasses",
+      "name": "axiom-and-environment-audit",
+      "passed": true
+    },
+    {
+      "details": {
+        "checker_available": true,
+        "fresh_module": "MathsConjectures.Problems.PatternMinerB61.Proof",
+        "modules": [
+          "MathsConjectures.Problems.PatternMinerB61.Bruhat",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+          "MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+          "MathsConjectures.Problems.PatternMinerB61.CertData",
+          "MathsConjectures.Problems.PatternMinerB61.CertEngine",
+          "MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+          "MathsConjectures.Problems.PatternMinerB61.Proof",
+          "MathsConjectures.Problems.PatternMinerB61.Spec"
+        ]
+      },
+      "layer": 6,
+      "message": "fresh leanchecker --fresh and per-module stock-kernel replay passed for every problem module",
+      "name": "fresh-stock-kernel-replay",
+      "passed": true
+    },
+    {
+      "details": {
+        "receipt_file": "VERIFICATION_RECEIPT.json"
+      },
+      "layer": 7,
+      "message": "all gates passed; receipt is written only after hash, boundary, clean build, kernel, audit, nonce, and replay checks",
+      "name": "deterministic-receipt",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "platform": {
+    "machine": "AMD64",
+    "python_version": "3.13.0",
+    "release": "11",
+    "system": "Windows"
+  },
+  "problem": {
+    "dir": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\PatternMinerB61",
+    "dir_relative": "MathsConjectures/Problems/PatternMinerB61",
+    "project_root": "D:\\ai-dev-asus\\maths-conjectures\\lean"
+  },
+  "receipt_path": "D:\\ai-dev-asus\\maths-conjectures\\lean\\MathsConjectures\\Problems\\PatternMinerB61\\VERIFICATION_RECEIPT.json",
+  "schema_version": 2,
+  "sources": {
+    "audit_modules": [
+      "MathsConjectures.Problems.PatternMinerB61.Bruhat",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+      "MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+      "MathsConjectures.Problems.PatternMinerB61.CertData",
+      "MathsConjectures.Problems.PatternMinerB61.CertEngine",
+      "MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+      "MathsConjectures.Problems.PatternMinerB61.Proof",
+      "MathsConjectures.Problems.PatternMinerB61.Spec"
+    ],
+    "external_imports": [],
+    "files": [
+      {
+        "bytes": 64530,
+        "module": "MathsConjectures.Problems.PatternMinerB61.Bruhat",
+        "path": "MathsConjectures/Problems/PatternMinerB61/Bruhat.lean",
+        "reachable_from_proof": true,
+        "sha256": "a951bac4f49648e03f823cd0cd4a824cf5a3c685d3e8c335fe6611e6923c4c72"
+      },
+      {
+        "bytes": 228,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertCheck0.lean",
+        "reachable_from_proof": true,
+        "sha256": "f721c33defdd206c516f0082442bd822eee9a200d2d9cf217ad09550dc05676c"
+      },
+      {
+        "bytes": 230,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertCheck1.lean",
+        "reachable_from_proof": true,
+        "sha256": "bedef9712b092b99b18b28aba4a3c8e474c8aa6bafb251f6ad3313231ca39df0"
+      },
+      {
+        "bytes": 230,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertCheck2.lean",
+        "reachable_from_proof": true,
+        "sha256": "8ffbe044ccd3ef444f8956349634104514145196d0b46f419ec61aa342d2fa42"
+      },
+      {
+        "bytes": 230,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertCheck3.lean",
+        "reachable_from_proof": true,
+        "sha256": "256fe7eaeb31991a7f0392857f05b2b957eec396b013a80a0d26316b60755192"
+      },
+      {
+        "bytes": 230,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertCheck4.lean",
+        "reachable_from_proof": true,
+        "sha256": "c23599e56ec9006b02c8f9e845b27c09e2c216d21eb83e7fa8a9a79846184400"
+      },
+      {
+        "bytes": 230,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertCheck5.lean",
+        "reachable_from_proof": true,
+        "sha256": "7ba6928b63209f226dd654353e896ee7d910220bd4ec022e41d7d14a0a600bd6"
+      },
+      {
+        "bytes": 136618,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertData.lean",
+        "reachable_from_proof": true,
+        "sha256": "b8b22c4935248c13b0f206a723af45624c28620844866bea935b935d8035460e"
+      },
+      {
+        "bytes": 119560,
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertEngine",
+        "path": "MathsConjectures/Problems/PatternMinerB61/CertEngine.lean",
+        "reachable_from_proof": true,
+        "sha256": "2d98361acf4262d54af016a3d47de2a54f350a4fba7a69d246883373a1f42c16"
+      },
+      {
+        "bytes": 150538,
+        "module": "MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+        "path": "MathsConjectures/Problems/PatternMinerB61/HeckeKL.lean",
+        "reachable_from_proof": true,
+        "sha256": "7f6aee9c95da8dbcc1d558e7a398222dbdd6d719e5bd7725dc3ba0a4d3fc3afa"
+      },
+      {
+        "bytes": 9898,
+        "module": "MathsConjectures.Problems.PatternMinerB61.Proof",
+        "path": "MathsConjectures/Problems/PatternMinerB61/Proof.lean",
+        "reachable_from_proof": true,
+        "sha256": "39024eccdae816a955327919f45a905441627e1e6c496401028c20c29afde79f"
+      },
+      {
+        "bytes": 12324,
+        "module": "MathsConjectures.Problems.PatternMinerB61.Spec",
+        "path": "MathsConjectures/Problems/PatternMinerB61/Spec.lean",
+        "reachable_from_proof": true,
+        "sha256": "00f5debc7ee821366f71e2f0834a7cbc348c580c76f9837e301263315624fc68"
+      }
+    ],
+    "local_edges": [
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/Bruhat.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.Spec",
+        "to": "MathsConjectures/Problems/PatternMinerB61/Spec.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertCheck0.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertData.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertCheck1.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertData.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertCheck2.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertData.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertCheck3.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertData.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertCheck4.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertData.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertCheck5.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertData",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertData.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertData.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertEngine",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertEngine.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/CertEngine.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.HeckeKL",
+        "to": "MathsConjectures/Problems/PatternMinerB61/HeckeKL.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/HeckeKL.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.Bruhat",
+        "to": "MathsConjectures/Problems/PatternMinerB61/Bruhat.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/Proof.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck0",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertCheck0.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/Proof.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck1",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertCheck1.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/Proof.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck2",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertCheck2.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/Proof.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck3",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertCheck3.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/Proof.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck4",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertCheck4.lean"
+      },
+      {
+        "from": "MathsConjectures/Problems/PatternMinerB61/Proof.lean",
+        "module": "MathsConjectures.Problems.PatternMinerB61.CertCheck5",
+        "to": "MathsConjectures/Problems/PatternMinerB61/CertCheck5.lean"
+      }
+    ],
+    "proof_module": "MathsConjectures.Problems.PatternMinerB61.Proof",
+    "spec_module": "MathsConjectures.Problems.PatternMinerB61.Spec"
+  },
+  "spec_lock": {
+    "allowed_external_prefixes": [
+      "Init",
+      "Std"
+    ],
+    "hashes": {
+      "Spec.lean": "00f5debc7ee821366f71e2f0834a7cbc348c580c76f9837e301263315624fc68",
+      "lake-manifest.json": "54e3212e78483dc4757ac8f2d46714a92921a1bcc2e25eb1257918042d3e0acc",
+      "lakefile.toml": "0ce51664d2ee4ff1bddd96d966b05e6cdb861f7efc058e6075934753025a5047",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "mode": "disprove",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\locks\\PatternMinerB61.lock.json",
+    "source": "Zeng, Hasan, Yang, Meng, Kvinge, arXiv:2611.33966v1 (25 Nov 2026), PatternMiner Conjecture B.6.1"
+  },
+  "toolchain": {
+    "pin": "leanprover/lean4:v4.35.0"
+  },
+  "tools": {
+    "actual": {
+      "lake": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\toolchains\\leanprover--lean4---v4.35.0\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    },
+    "elan_bin": "C:\\Users\\hemant\\.elan\\bin",
+    "shims": {
+      "elan": "C:\\Users\\hemant\\.elan\\bin\\elan.exe",
+      "lake": "C:\\Users\\hemant\\.elan\\bin\\lake.exe",
+      "lean": "C:\\Users\\hemant\\.elan\\bin\\lean.exe",
+      "leanchecker": "C:\\Users\\hemant\\.elan\\bin\\leanchecker.exe"
+    }
+  },
+  "verdict": "DISPROVED",
+  "verifier": {
+    "name": "verify_lean.py",
+    "path": "D:\\ai-dev-asus\\maths-conjectures\\scripts\\verify_lean.py"
+  }
+}

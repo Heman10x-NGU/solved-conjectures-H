@@ -42,6 +42,7 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
 | **06** | [**Bayesian Security Games — Equilibrium Interchangeability & Convexity**](problems/02-bayesian-security-interchangeability/)<br><sub>Li, Conitzer & Korzhyk (IJCAI 2016 / `arXiv:1602.01896`, Theorem 2) · Attr: Conitzer (`arXiv:2610.08796`)</sub> | **`Disproved`** | Explicit `3×3` uniform-prior integer-payoff counterexample refuting Nash equilibrium interchangeability and proving the Bayes–Nash defender coverage set is non-convex (constructive `[propext, Quot.sound]` only). | [Paper](problems/02-bayesian-security-interchangeability/paper.pdf) · [Lean](problems/02-bayesian-security-interchangeability/lean/) · [Verify](problems/02-bayesian-security-interchangeability/verify.py) | `Lean 4.35` · `204 thms` · `1.01s` · `leanchecker --fresh` |
 | **07** | [**Unit Quaternion Sequences — Sam Blake Conjecture 5.2**](problems/09-blake-quaternion-5-2/)<br><sub>Sam Blake (`arXiv:2611.19627v1`, Conjecture 5.2)</sub> | **`Proved`** | Proves no sequence of length `M ≥ 2` over `Q₈ = {±1, ±i, ±j, ±k}` has noncentral type `±i, ±j, ±k` via a 5-line lag-1 parity obstruction using `Q₈ → Q₈/{±1} ≅ 𝔽₂²` (constructive `[propext, Quot.sound]` only). | [Paper](problems/09-blake-quaternion-5-2/paper.pdf) · [Lean](problems/09-blake-quaternion-5-2/lean/) · [Verify](problems/09-blake-quaternion-5-2/verify.py) | `Lean 4.35` · `32 thms` · `3.64s` · `leanchecker --fresh` |
 | **08** | [**Misère Quaternary Game `0.3122` — Kai Liang Conjecture 4.1**](problems/07-liang-quaternary-41/)<br><sub>Kai Liang (`arXiv:2611.29198v1`, Conjecture 4.1)</sub> | **`Disproved + Repaired`** | Disproves the 98-state four-heap rule via `(2,2,2,7)` (`N`) vs. `(2,2,2,14)` (`P`), and proves the exact sharp threshold `ClassifiedFrom(k) ↔ 3 ≤ k` via period-7 folding and `5,184` kernel-checked transfer equations. | [Paper](problems/07-liang-quaternary-41/paper.pdf) · [Lean](problems/07-liang-quaternary-41/lean/) · [Verify](problems/07-liang-quaternary-41/verify.py) | `Lean 4.35` · `122 thms` · `24.6s` · `leanchecker --fresh` |
+| **09** | [**PatternMiner Conjecture B.6.1 — Kazhdan–Lusztig Top Coefficient in `S₁₁`**](problems/06-patternminer-b61-counterexample/)<br><sub>Zeng, Hasan, Yang, Meng & Kvinge (`arXiv:2611.33966v1`, Conj. B.6.1)</sub> | **`Disproved`** | Disproves the genus-zero bound `[q^((d-1)/2)] P_{x,w}(q) ≤ 1` in `S₁₁` (`d = 13, c = 4, G = 0`, universally connected chains) with `[q⁶] P_{x,w}(q) = 3 > 1` via first-principles Hecke/KL formalization and 1,072-node SWAR DAG. | [Paper](problems/06-patternminer-b61-counterexample/paper.pdf) · [Lean](problems/06-patternminer-b61-counterexample/lean/) · [Verify](problems/06-patternminer-b61-counterexample/verify.py) | `Lean 4.35` · `1,525 thms` · `30.0s` · `leanchecker --fresh` |
 
 ---
 
@@ -110,6 +111,22 @@ Each problem is released one at a time with a standalone Lean 4 package, a short
       </a>
       <br/>
       <strong>08 · Misère Quaternary Game <code>0.3122</code> (arXiv:2611.29198, Conj. 4.1)</strong> — Disproved at <code>(2,2,2,7)</code> vs. <code>(2,2,2,14)</code> and sharply repaired: the 98-state rule holds on <code>x, y ≥ k</code> iff <code>k ≥ 3</code>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="problems/06-patternminer-b61-counterexample/README.md">
+        <img src="problems/06-patternminer-b61-counterexample/visual.png" alt="PatternMiner Conjecture B.6.1 Counterexample in S11" width="100%"/>
+      </a>
+      <br/>
+      <strong>09 · PatternMiner Conj. B.6.1 Disproof (arXiv:2611.33966)</strong> — First counterexample in <code>S₁₁</code> (genus 0, odd length 13, universally connected chains) with top Kazhdan–Lusztig coefficient <code>[q⁶] P_{x,w}(q) = 3 &gt; 1</code>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="problems/06-patternminer-b61-counterexample/paper.pdf">
+        <img src="problems/06-patternminer-b61-counterexample/paper_page1.png" alt="PatternMiner Conj. B.6.1 Paper Page 1" width="100%"/>
+      </a>
+      <br/>
+      <strong>09 · 2-Page Formal Paper</strong> — First-principles Lean 4.35 Hecke algebra / Kazhdan–Lusztig formalization and 1,072-node SWAR DAG certificate (1,525 theorems, 30.0s build).
     </td>
   </tr>
 </table>
