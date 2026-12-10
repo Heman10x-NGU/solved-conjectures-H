@@ -2,15 +2,17 @@ cff-version: 1.2.0
 message: "If you reference, reuse, or build upon any formal proof or paper in this repository, please cite it as below."
 type: software
 title: "solved-conjectures-H: Machine-Verified Resolutions of Open Mathematical Conjectures in Lean 4"
+abstract: "A self-contained repository of nine machine-verified proofs and disproofs of open mathematical conjectures formalized from first principles in Lean 4.35.0 (pure Init, zero Mathlib, zero sorry, zero native_decide) with standalone Python verifiers, writeups, and SHA-256 provenance manifests."
 authors:
   - given-names: "Hemant"
     family-names: "Kumar"
     alias: "Heman10x-NGU"
+    orcid: "https://orcid.org/0009-0008-6387-1934"
 repository-code: "https://github.com/Heman10x-NGU/solved-conjectures-H"
 url: "https://github.com/Heman10x-NGU/solved-conjectures-H"
 license: "Apache-2.0"
-version: "0.1.0"
-date-released: "2026-11-27"
+version: "1.0.0"
+date-released: "2026-12-10"
 keywords:
   - lean4
   - formal-verification
