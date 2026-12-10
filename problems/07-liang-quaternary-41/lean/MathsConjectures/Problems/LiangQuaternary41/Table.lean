@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.LiangQuaternary41.Spec
+module
+
+public import Init
+public import MathsConjectures.Problems.LiangQuaternary41.Spec
+
+@[expose] public section
 
 namespace Liang
 -- Row (a,b,u) packs the twenty gap outcomes, least significant bit first.

@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.BoardGameParking52.Recurrence
+module
+
+public import Init
+public import MathsConjectures.Problems.BoardGameParking52.Recurrence
+
+@[expose] public section
 
 namespace BGP52
 

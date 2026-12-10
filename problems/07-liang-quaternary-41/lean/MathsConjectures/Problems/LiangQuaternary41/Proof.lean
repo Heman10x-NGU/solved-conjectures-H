@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.LiangQuaternary41.Game
+module
+
+public import Init
+public import MathsConjectures.Problems.LiangQuaternary41.Game
+
+@[expose] public section
 
 namespace Proof
 open Spec Liang

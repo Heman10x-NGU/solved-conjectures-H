@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.BoardGameParking52.BallotCount
+module
+
+public import Init
+public import MathsConjectures.Problems.BoardGameParking52.BallotCount
+
+@[expose] public section
 
 namespace BGP52
 
@@ -963,4 +968,3 @@ theorem extCount_dropShift {L r j : Nat} {B pi : List Nat}
     exact ⟨mem_allWords.mpr ⟨by simp [hslen'], hs_in⟩, beq_iff_eq.mpr heq_pi, hs_map⟩
 
 end BGP52
-

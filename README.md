@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/Kernels-leanchecker%20%2B%20nanoda-58a6ff?style=flat-square" alt="Dual Kernel">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Code-Apache%202.0-blue?style=flat-square" alt="Apache-2.0"></a>
   <a href="./LICENSE-CC.md"><img src="https://img.shields.io/badge/Papers-CC%20BY%204.0-8957e5?style=flat-square" alt="CC-BY-4.0"></a>
+  <a href="https://doi.org/10.5281/zenodo.25061749"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25061749.svg" alt="DOI 10.5281/zenodo.25061749"></a>
 </p>
 
 A curated, self-contained repository of **machine-verified proofs and disproofs of open mathematical conjectures**, formalized from first principles in **Lean 4.35.0** (`import Init` only — zero Mathlib dependencies, zero `sorry`, zero `native_decide`) and independently replayed on two distinct kernels (`leanchecker --fresh` and `nanoda`).

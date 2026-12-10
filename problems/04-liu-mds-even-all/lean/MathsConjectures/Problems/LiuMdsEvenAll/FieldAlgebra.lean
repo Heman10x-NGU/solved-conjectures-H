@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.LiuMdsEvenAll.Spec
+module
+
+public import Init
+public import MathsConjectures.Problems.LiuMdsEvenAll.Spec
+
+@[expose] public section
 
 namespace LiuMdsEvenAll.FieldAlgebra
 open Spec

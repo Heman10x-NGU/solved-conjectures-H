@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.BlakeQuaternion5_2.Spec
+module
+
+public import Init
+public import MathsConjectures.Problems.BlakeQuaternion5_2.Spec
+
+@[expose] public section
 
 namespace Proof
 open Spec

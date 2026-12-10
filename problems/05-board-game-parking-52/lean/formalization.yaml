@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Universal Motzkin Formula for Backgammon Parking Functions (Clifton–Harris–Khaqan Q5.2) in Lean 4"
+  description: >-
+    A pure-Init Lean 4.35.0 formalization (zero Mathlib dependencies, zero sorry,
+    zero native_decide) unconditionally resolving Question 5.2 of Clifton, Harris,
+    and Khaqan (arXiv:2611.29890v1) on backgammon parking functions. Proves for
+    every fixed k : Nat that there exists an explicit finite integer linear
+    combination of shifted Motzkin numbers (with nonnegative indices for all n > k)
+    equaling |Out_B^{-1}(1, 2, ..., k, n, n - 1, ..., k + 1)| for every n > k, via
+    a Catalan-Ballot recurrence and block-deletion bijection.
+  authors:
+    - "Hemant Kumar"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Hemant Kumar"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05A15", "05A19"]
+
+sources:
+  - title: "Universal Shifted Motzkin Formula for Backgammon Parking Functions"
+    authors:
+      - "Hemant Kumar"
+    id: "doi:10.5281/zenodo.25061750"
+    type: "original-proof"
+    location: "https://github.com/Heman10x-NGU/solved-conjectures-H/tree/main/problems/05-board-game-parking-52"
+    relationship: "other"
+    note: >-
+      Original proof first presented by this formalization and accompanying
+      writeup, giving an explicit recursive shifted-Motzkin formula for all k >= 0
+      and all n > k.
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+  - title: "Board game parking functions"
+    authors:
+      - "Alexander Clifton"
+      - "Pamela E. Harris"
+      - "Manahil Khaqan"
+    id: "arXiv:2611.29890v1"
+    type: "paper"
+    location: "Section 5, Question 5.2"
+    relationship: "background"
+    note: >-
+      Poses Question 5.2 asking whether |Out_B^{-1}(1, ..., k, n, n - 1, ..., k + 1)|
+      for n > k can be expressed as a sum involving Motzkin numbers whose indices
+      depend on n.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+status:
+  scope: >-
+    Proves BoardGameParking52.universal_motzkin_formula unconditionally for all
+    k : Nat and all n > k using only [propext, Quot.sound, Classical.choice], zero
+    sorry, and zero native_decide.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-4-neon"]
+      framework: "T3 Code"
+      tool_setup: >-
+        AI-assisted bijective/recurrence synthesis and pure-Init Lean 4.35.0
+        formalization directed by Hemant Kumar.
+      cost:
+        wall_time: "completed on 2026-11-27"
+        spend_usd: "subscription-based"
+        hardware: "Apple Silicon Mac and GitHub Actions"
+      prompting_notes: >-
+        Human selected the target open question, enforced zero-sorry and pure-Init
+        verification standards, audited statement fidelity, and directed packaging.
+  spend_usd: "subscription-based"
+  notes: >-
+    Mechanically verified by Lean 4.35.0, leanchecker --fresh, independent Python
+    verifier (verify.py), and Palomar Comparator preflight.
+
+fidelity:
+  divergences: >-
+    None known. Preferences are 0-indexed over {0, ..., n - 1} and cars are
+    1-indexed over {1, ..., n} with 0 representing an empty spot, matching the
+    backgammon parking rule and Out_B^{-1} preimage cardinality directly.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Hemant Kumar (oversight and provenance audit)"
+    - "Independent automated proof and spec-fidelity audit (AUDIT.md)"
+  notes: >-
+    Mechanically verified with zero warnings, leanchecker --fresh, and independent
+    Python brute-force checks. No external human mathematical referee has reviewed yet.
+
+alignment:
+  namespace: "BoardGameParking52"
+  statements:
+    - source: "Clifton, Harris & Khaqan (arXiv:2611.29890v1, Question 5.2)"
+      lean: "BoardGameParking52.universal_motzkin_formula"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Proves the universal finite shifted-Motzkin linear combination for all
+        k : Nat and n > k using only [propext, Quot.sound, Classical.choice].

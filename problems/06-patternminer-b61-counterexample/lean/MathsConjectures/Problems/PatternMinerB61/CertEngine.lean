@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.PatternMinerB61.HeckeKL
+module
+
+public import Init
+public import MathsConjectures.Problems.PatternMinerB61.HeckeKL
+
+@[expose] public section
 
 namespace PatternMinerB61
 open Spec
@@ -637,7 +642,7 @@ theorem isValidPerm_packPerm (q : Perm 11) : isValidPerm (packPerm q) = true := 
     · rw [h1]; exact h3
     · rw [h2]; exact h4
 
-private theorem isValidPermAux_spec {p ip : Nat} (h : isValidPermAux p ip 0 = true) :
+theorem isValidPermAux_spec {p ip : Nat} (h : isValidPermAux p ip 0 = true) :
     ∀ i < 11, getP p i < 11 ∧ getP ip i < 11 ∧ getP ip (getP p i) = i ∧ getP p (getP ip i) = i := by
   suffices hs : ∀ rem k, 11 - k = rem → k ≤ 11 → isValidPermAux p ip k = true →
       ∀ i, k ≤ i → i < 11 → getP p i < 11 ∧ getP ip i < 11 ∧ getP ip (getP p i) = i ∧ getP p (getP ip i) = i from
@@ -2482,4 +2487,3 @@ theorem verifyDag_sound {P : Perm 11 → Perm 11 → Poly} (hKL : IsKLFamily 11 
       · cases hvn
 
 end PatternMinerB61
-

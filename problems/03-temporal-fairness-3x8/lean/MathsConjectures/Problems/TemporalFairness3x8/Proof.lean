@@ -1,15 +1,20 @@
-import MathsConjectures.Problems.TemporalFairness3x8.Spec
-import MathsConjectures.Problems.TemporalFairness3x8.RupEngine
-import MathsConjectures.Problems.TemporalFairness3x8.Case0
-import MathsConjectures.Problems.TemporalFairness3x8.Case1
-import MathsConjectures.Problems.TemporalFairness3x8.Case2
-import MathsConjectures.Problems.TemporalFairness3x8.Case3
-import MathsConjectures.Problems.TemporalFairness3x8.Case4
-import MathsConjectures.Problems.TemporalFairness3x8.Case5
-import MathsConjectures.Problems.TemporalFairness3x8.Case6
-import MathsConjectures.Problems.TemporalFairness3x8.Case7
-import MathsConjectures.Problems.TemporalFairness3x8.Case8
-import MathsConjectures.Problems.TemporalFairness3x8.Case9
+module
+
+public import Init
+public import MathsConjectures.Problems.TemporalFairness3x8.Spec
+public import MathsConjectures.Problems.TemporalFairness3x8.RupEngine
+public import MathsConjectures.Problems.TemporalFairness3x8.Case0
+public import MathsConjectures.Problems.TemporalFairness3x8.Case1
+public import MathsConjectures.Problems.TemporalFairness3x8.Case2
+public import MathsConjectures.Problems.TemporalFairness3x8.Case3
+public import MathsConjectures.Problems.TemporalFairness3x8.Case4
+public import MathsConjectures.Problems.TemporalFairness3x8.Case5
+public import MathsConjectures.Problems.TemporalFairness3x8.Case6
+public import MathsConjectures.Problems.TemporalFairness3x8.Case7
+public import MathsConjectures.Problems.TemporalFairness3x8.Case8
+public import MathsConjectures.Problems.TemporalFairness3x8.Case9
+
+@[expose] public section
 
 namespace Proof
 open TF3x8

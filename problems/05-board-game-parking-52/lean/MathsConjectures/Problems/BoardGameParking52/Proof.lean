@@ -1,6 +1,11 @@
-import MathsConjectures.Problems.BoardGameParking52.Spec
-import MathsConjectures.Problems.BoardGameParking52.MotzkinRec
-import MathsConjectures.Problems.BoardGameParking52.BackgammonRev
+module
+
+public import Init
+public import MathsConjectures.Problems.BoardGameParking52.Spec
+public import MathsConjectures.Problems.BoardGameParking52.MotzkinRec
+public import MathsConjectures.Problems.BoardGameParking52.BackgammonRev
+
+@[expose] public section
 
 namespace Proof
 

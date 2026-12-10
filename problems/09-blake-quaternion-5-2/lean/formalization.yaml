@@ -1,0 +1,106 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Constructive Proof of Sam Blake Conjecture 5.2 on Unit Quaternion Sequences in Lean 4"
+  description: >-
+    A constructive Lean 4.35.0 formalization (Std only, zero Mathlib, zero sorry,
+    zero Classical.choice) proving Conjecture 5.2 of Sam Blake (arXiv:2611.19627v1)
+    for every sequence length M >= 2: no sequence over Q_8 = {+-1, +-i, +-j, +-k}
+    has noncentral twist type +-i, +-j, or +-k. The proof maps the Hurwitz/Lipschitz
+    integer quaternion ring into F_2^2 via P(a + bi + cj + dk) = ((b + d) mod 2,
+    (c + d) mod 2), which restricts on Q_8 to the quotient homomorphism
+    Q_8 -> Q_8/{+-1} ~= F_2^2; summing along off-peak lag 1 telescopes all internal
+    terms and forces P(theta_s^u(1)) = P(u) != (0, 0).
+  authors:
+    - "Hemant Kumar"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Hemant Kumar"
+
+classification:
+  arxiv: ["math.CO", "cs.IT"]
+  msc2020: ["05B20", "94A55", "20D99"]
+
+sources:
+  - title: "Constructive Lag-1 Parity Proof of Sam Blake Conjecture 5.2 over Q_8"
+    authors:
+      - "Hemant Kumar"
+    id: "doi:10.5281/zenodo.25061750"
+    type: "original-proof"
+    location: "https://github.com/Heman10x-NGU/solved-conjectures-H/tree/main/problems/09-blake-quaternion-5-2"
+    relationship: "other"
+    note: >-
+      Original unconditional constructive proof first presented by this
+      formalization and accompanying writeup.
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+  - title: "A Recursive Construction of Perfect and Odd Perfect Sequences of Unbounded Length over the Unit Quaternions"
+    authors:
+      - "Sam Blake"
+    id: "arXiv:2611.19627v1"
+    type: "paper"
+    location: "Definition 2.1; Conjecture 5.2"
+    relationship: "background"
+    note: >-
+      Proves Proposition 5.1 for lengths not divisible by 4 and M in {4, 8, 12},
+      and conjectures (Conjecture 5.2) that no sequence of length M >= 2 over Q_8
+      has type +-i, +-j, or +-k.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+status:
+  scope: >-
+    Proves BlakeQuaternion5_2.no_noncentral_twist unconditionally for every list
+    s : List Q8 with 2 <= s.length and every noncentral twist u using only
+    [propext, Quot.sound] (zero Classical.choice, zero sorry, zero native_decide).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-4-neon"]
+      framework: "T3 Code"
+      tool_setup: >-
+        AI-assisted algebraic obstruction synthesis and constructive Lean 4.35.0
+        formalization directed by Hemant Kumar.
+      cost:
+        wall_time: "completed on 2026-11-27"
+        spend_usd: "subscription-based"
+        hardware: "Apple Silicon Mac and GitHub Actions"
+      prompting_notes: >-
+        Human selected the target conjecture, enforced zero-sorry and constructive
+        verification standards, audited statement fidelity, and directed packaging.
+  spend_usd: "subscription-based"
+  notes: >-
+    Mechanically verified by Lean 4.35.0, leanchecker --fresh, independent Python
+    verifier (verify.py checking 28,080 word/twist pairs + all 64 Q8 pairs), and
+    Palomar Comparator preflight.
+
+fidelity:
+  divergences: >-
+    None known. Encodes Q_8, right-twisted extension w_{qM + r} = s_r * u^q,
+    twisted periodic autocorrelation theta_s^u(lag), and HasType directly in
+    standard Lean 4 without Mathlib.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Hemant Kumar (oversight and provenance audit)"
+    - "Independent automated proof and spec-fidelity audit (AUDIT.md)"
+  notes: >-
+    Mechanically verified with zero warnings, leanchecker --fresh, and independent
+    Python verification. No external human mathematical referee has reviewed yet.
+
+alignment:
+  namespace: "BlakeQuaternion5_2"
+  statements:
+    - source: "Sam Blake (arXiv:2611.19627v1, Conjecture 5.2)"
+      lean: "BlakeQuaternion5_2.no_noncentral_twist"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Proves ∀ s u, 2 ≤ s.length → u.axis ≠ .r → ¬ HasType s u constructively
+        using only [propext, Quot.sound].

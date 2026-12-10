@@ -1,3 +1,9 @@
+module
+
+public import Init
+
+@[expose] public section
+
 namespace Spec
 
 /-- Auxiliary bounded-expansion counter.  The first `Nat` argument is structural

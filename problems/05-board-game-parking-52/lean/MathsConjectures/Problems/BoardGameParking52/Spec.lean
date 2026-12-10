@@ -1,3 +1,9 @@
+module
+
+public import Init
+
+@[expose] public section
+
 namespace Spec
 
 /-- Index of the first `0` (empty spot) in a board, or `b.length` if full. -/

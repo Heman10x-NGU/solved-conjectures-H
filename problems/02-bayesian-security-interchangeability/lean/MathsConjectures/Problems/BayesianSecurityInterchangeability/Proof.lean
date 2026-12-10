@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec
+module
+
+public import Init
+public import MathsConjectures.Problems.BayesianSecurityInterchangeability.Spec
+
+@[expose] public section
 
 namespace Proof
 open Spec
@@ -305,7 +310,7 @@ private theorem q_lt_of_eq_lt {a b c : Q} (h1 : Q.eq a b) (h2 : Q.lt b c) : Q.lt
 
 /-! ### Explicit 3×3 Strictly Positive Counterexample (`g3x3`) -/
 
-private def qFrac (a : Int) (b : Nat) (hb : 0 < b := by omega) : Q := ⟨a, b, hb⟩
+def qFrac (a : Int) (b : Nat) (hb : 0 < b := by omega) : Q := ⟨a, b, hb⟩
 
 /-- Strictly positive 3×3 Bayesian simple security game (`m = 3, n = 3, r = 2`,
 uniform priors `π = (1/3, 1/3, 1/3)`, `dU = (0,0,0)`, `dC = (2,2,2)`,
@@ -662,7 +667,7 @@ private theorem q_eq_one_of_sum_zeros_2 {q0 q1 q2 : Q}
   have e3 := q_zero_add q2
   exact q_eq_trans (q_eq_symm (q_eq_trans e1 (q_eq_trans e2 e3))) hsum
 
-private def cDevMid : Fin g3x3.m → Q
+def cDevMid : Fin g3x3.m → Q
   | ⟨0, _⟩ => Q.one
   | ⟨1, _⟩ => Q.zero
   | ⟨2, _⟩ => Q.one

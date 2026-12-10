@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.PatternMinerB61.Spec
+module
+
+public import Init
+public import MathsConjectures.Problems.PatternMinerB61.Spec
+
+@[expose] public section
 
 namespace PatternMinerB61
 open Spec

@@ -1,6 +1,11 @@
-import MathsConjectures.Problems.LiuMdsEvenAll.Spec
-import MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra
-import MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport
+module
+
+public import Init
+public import MathsConjectures.Problems.LiuMdsEvenAll.Spec
+public import MathsConjectures.Problems.LiuMdsEvenAll.FieldAlgebra
+public import MathsConjectures.Problems.LiuMdsEvenAll.FieldTransport
+
+@[expose] public section
 
 namespace LiuMdsEvenAll.SmallImpossibility
 open Spec

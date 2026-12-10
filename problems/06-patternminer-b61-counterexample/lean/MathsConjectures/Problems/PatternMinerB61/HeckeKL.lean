@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.PatternMinerB61.Bruhat
+module
+
+public import Init
+public import MathsConjectures.Problems.PatternMinerB61.Bruhat
+
+@[expose] public section
 
 namespace PatternMinerB61
 open Spec

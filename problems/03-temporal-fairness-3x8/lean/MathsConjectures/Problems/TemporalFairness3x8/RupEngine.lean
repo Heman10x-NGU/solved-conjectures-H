@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.TemporalFairness3x8.Spec
+module
+
+public import Init
+public import MathsConjectures.Problems.TemporalFairness3x8.Spec
+
+@[expose] public section
 
 namespace TF3x8
 

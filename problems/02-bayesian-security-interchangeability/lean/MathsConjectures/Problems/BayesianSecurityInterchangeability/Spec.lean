@@ -1,3 +1,9 @@
+module
+
+public import Init
+
+@[expose] public section
+
 namespace Spec
 
 /-- Exact rational number represented as an integer numerator and a positive natural denominator. -/

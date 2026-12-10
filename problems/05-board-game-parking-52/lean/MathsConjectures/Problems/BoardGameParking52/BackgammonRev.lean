@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.BoardGameParking52.CatalanRec
+module
+
+public import Init
+public import MathsConjectures.Problems.BoardGameParking52.CatalanRec
+
+@[expose] public section
 
 namespace BGP52
 

@@ -1,4 +1,10 @@
-import MathsConjectures.Problems.LiangQuaternary41.Certificate
+module
+
+public import Init
+public import MathsConjectures.Problems.LiangQuaternary41.Certificate
+
+@[expose] public section
+
 namespace Liang
 open Spec
 set_option maxRecDepth 10000

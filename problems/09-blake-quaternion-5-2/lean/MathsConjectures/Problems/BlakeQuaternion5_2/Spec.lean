@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
   Sam Blake, "A Recursive Construction of Perfect and Odd Perfect Sequences

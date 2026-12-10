@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.TemporalFairness3x8.RupEngine
+module
+
+public import Init
+public import MathsConjectures.Problems.TemporalFairness3x8.RupEngine
+
+@[expose] public section
 
 set_option maxRecDepth 100000
 

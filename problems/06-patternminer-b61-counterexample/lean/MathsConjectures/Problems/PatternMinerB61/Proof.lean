@@ -1,9 +1,14 @@
-import MathsConjectures.Problems.PatternMinerB61.CertCheck0
-import MathsConjectures.Problems.PatternMinerB61.CertCheck1
-import MathsConjectures.Problems.PatternMinerB61.CertCheck2
-import MathsConjectures.Problems.PatternMinerB61.CertCheck3
-import MathsConjectures.Problems.PatternMinerB61.CertCheck4
-import MathsConjectures.Problems.PatternMinerB61.CertCheck5
+module
+
+public import Init
+public import MathsConjectures.Problems.PatternMinerB61.CertCheck0
+public import MathsConjectures.Problems.PatternMinerB61.CertCheck1
+public import MathsConjectures.Problems.PatternMinerB61.CertCheck2
+public import MathsConjectures.Problems.PatternMinerB61.CertCheck3
+public import MathsConjectures.Problems.PatternMinerB61.CertCheck4
+public import MathsConjectures.Problems.PatternMinerB61.CertCheck5
+
+@[expose] public section
 
 namespace Proof
 open PatternMinerB61 Spec

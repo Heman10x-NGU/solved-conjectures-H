@@ -1,3 +1,9 @@
+module
+
+public import Init
+
+@[expose] public section
+
 namespace Spec
 
 /-- Cost to evaluator `i` of all chores assigned to `owner` among the first `t` chores. -/

@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.CoonsLiminf.Spec
+module
+
+public import Init
+public import MathsConjectures.Problems.CoonsLiminf.Spec
+
+@[expose] public section
 
 namespace Proof
 open Spec

@@ -1,0 +1,106 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Disproof of Universal Strict lim inf Separation in Coons's l-ary Partition Problem in Lean 4"
+  description: >-
+    A pure-Init Lean 4.35.0 formalization (zero Mathlib dependencies, zero sorry,
+    zero native_decide) refuting universal strict separation of adjacent lower
+    logarithmic growth exponents (lim inf) in Michael Coons's l-ary partition
+    problem (arXiv:2611.08109v1, Section 3). Proves that at radix l = 4 with
+    adjacent digit caps k = 8 and k + 1 = 9, both sequences satisfy
+    b_{4,8}(4^t - 1) = b_{4,9}(4^t - 1) = 2^(t - 1) along every valley while
+    n <= 16 * b_{4,8}(n)^2 uniformly, so both lower logarithmic growth exponents
+    equal 1/2 (expressed without reals via rational power separators a/b < c/d).
+  authors:
+    - "Hemant Kumar"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Hemant Kumar"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11P81", "11A63", "05A17"]
+
+sources:
+  - title: "Disproof of Universal Strict lim inf Separation in Coons's l-ary Partition Problem"
+    authors:
+      - "Hemant Kumar"
+    id: "doi:10.5281/zenodo.25061750"
+    type: "original-proof"
+    location: "https://github.com/Heman10x-NGU/solved-conjectures-H/tree/main/problems/08-coons-liminf-counterexample"
+    relationship: "other"
+    note: >-
+      Original counterexample and proof first presented by this formalization and
+      accompanying writeup.
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+  - title: "The Calkin–Wilf problems on l-ary partition functions"
+    authors:
+      - "Michael Coons"
+    id: "arXiv:2611.08109v1"
+    type: "paper"
+    location: "Section 3, Further remarks"
+    relationship: "background"
+    note: >-
+      After separating adjacent upper logarithmic growth exponents (lim sup),
+      asks what happens for the limit inferiors of log b_{l,k}(n) / log n.
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+status:
+  scope: >-
+    Proves CoonsLiminf.adjacent_liminf_separation_false (¬ Spec.Statement)
+    unconditionally using only [propext, Quot.sound, Classical.choice], zero sorry,
+    and zero native_decide.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-4-neon"]
+      framework: "T3 Code"
+      tool_setup: >-
+        AI-assisted carry-transition proof synthesis and pure-Init Lean 4.35.0
+        formalization directed by Hemant Kumar.
+      cost:
+        wall_time: "completed on 2026-11-27"
+        spend_usd: "subscription-based"
+        hardware: "Apple Silicon Mac and GitHub Actions"
+      prompting_notes: >-
+        Human selected the target open question, enforced zero-sorry and pure-Init
+        verification standards, audited statement fidelity, and directed packaging.
+  spend_usd: "subscription-based"
+  notes: >-
+    Mechanically verified by Lean 4.35.0, leanchecker --fresh, independent Python
+    DP verifier (verify.py), and Palomar Comparator preflight.
+
+fidelity:
+  divergences: >-
+    To stay in pure Init without Mathlib Real/log, strict lim inf inequality
+    lim inf (log b_{l,k}(n) / log n) < lim inf (log b_{l,k+1}(n) / log n) is
+    encoded equivalently via rational separators a/b < c/d with infinitely-often
+    b_{l,k}(n)^b <= n^a and eventual n^c <= b_{l,k+1}(n)^d.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Hemant Kumar (oversight and provenance audit)"
+    - "Independent automated proof and spec-fidelity audit (AUDIT.md)"
+  notes: >-
+    Mechanically verified with zero warnings, leanchecker --fresh, and independent
+    Python DP checks through n = 16,383. No external human mathematical referee has
+    reviewed yet.
+
+alignment:
+  namespace: "CoonsLiminf"
+  statements:
+    - source: "Michael Coons (arXiv:2611.08109v1, Section 3) — adjacent lim inf separation"
+      lean: "CoonsLiminf.adjacent_liminf_separation_false"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Proves ¬ Spec.Statement via (l, k) = (4, 8), where both lower logarithmic
+        growth exponents equal 1/2.

@@ -1,7 +1,12 @@
-import MathsConjectures.Problems.LiuMdsEvenAll.Spec
-import MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch
-import MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts
-import MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility
+module
+
+public import Init
+public import MathsConjectures.Problems.LiuMdsEvenAll.Spec
+public import MathsConjectures.Problems.LiuMdsEvenAll.TranslationBranch
+public import MathsConjectures.Problems.LiuMdsEvenAll.SmallCerts
+public import MathsConjectures.Problems.LiuMdsEvenAll.SmallImpossibility
+
+@[expose] public section
 
 namespace Proof
 open Spec

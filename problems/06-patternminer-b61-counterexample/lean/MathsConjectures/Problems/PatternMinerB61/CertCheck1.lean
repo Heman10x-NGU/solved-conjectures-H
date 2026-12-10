@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.PatternMinerB61.CertData
+module
+
+public import Init
+public import MathsConjectures.Problems.PatternMinerB61.CertData
+
+@[expose] public section
 
 namespace PatternMinerB61
 

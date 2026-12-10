@@ -1,4 +1,9 @@
-import MathsConjectures.Problems.BoardGameParking52.BoardBasics
+module
+
+public import Init
+public import MathsConjectures.Problems.BoardGameParking52.BoardBasics
+
+@[expose] public section
 
 namespace BGP52
 

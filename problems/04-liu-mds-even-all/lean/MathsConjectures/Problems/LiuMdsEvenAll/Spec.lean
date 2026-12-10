@@ -1,3 +1,9 @@
+module
+
+public import Init
+
+@[expose] public section
+
 namespace Spec
 
 /-- An explicit characteristic-2 finite field structure on `Fin q`.

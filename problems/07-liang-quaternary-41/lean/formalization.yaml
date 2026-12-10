@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Disproof and Sharp Threshold Repair for Kai Liang Conjecture 4.1 (Game 0.3122) in Lean 4"
+  description: >-
+    A pure-Init Lean 4.35.0 formalization (zero Mathlib dependencies, zero sorry,
+    zero native_decide) disproving and sharply repairing Conjecture 4.1 of Kai Liang
+    (arXiv:2611.29198v1) on the misere quaternary subtraction game 0.3122. Disproves
+    the unrestricted 98-state classification of o(2, 2, x, y) via the explicit
+    counterexample (2, 2, 2, 7) (N-position) vs. (2, 2, 2, 14) (P-position), both
+    sharing key (2, 0, false), and proves the exact sharp threshold: the 98-state
+    key determines o(2, 2, x, y) on x, y >= k if and only if 3 <= k, via period-7
+    folding at threshold 17 and 5,184 kernel-checked transfer equations.
+  authors:
+    - "Hemant Kumar"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Hemant Kumar"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["91A46"]
+
+sources:
+  - title: "Disproof and Sharp Threshold Repair for Kai Liang Conjecture 4.1 on Game 0.3122"
+    authors:
+      - "Hemant Kumar"
+    id: "doi:10.5281/zenodo.25061750"
+    type: "original-proof"
+    location: "https://github.com/Heman10x-NGU/solved-conjectures-H/tree/main/problems/07-liang-quaternary-41"
+    relationship: "other"
+    note: >-
+      Original disproof and sharp repair first presented by this formalization and
+      accompanying writeup.
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+  - title: "Quaternary games with infinite misere quotients"
+    authors:
+      - "Kai Liang"
+    id: "arXiv:2611.29198v1"
+    type: "paper"
+    location: "Section 4, Conjecture 4.1"
+    relationship: "background"
+    note: >-
+      Conjectures that the four-heap misere outcome o(2, 2, x, y) of quaternary
+      game 0.3122 is determined by the 98-state key (x mod 7, y mod 7, |x - y| <= 4).
+    license: "unknown"
+    author_endorsement: "not-contacted"
+
+status:
+  scope: >-
+    Proves LiangQuaternary41.disproof_and_sharp_cutoff unconditionally using only
+    [propext, Quot.sound, Classical.choice], zero sorry, and zero native_decide.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-4-neon"]
+      framework: "T3 Code"
+      tool_setup: >-
+        AI-assisted period-7 folding reduction and pure-Init Lean 4.35.0
+        formalization directed by Hemant Kumar.
+      cost:
+        wall_time: "completed on 2026-11-27"
+        spend_usd: "subscription-based"
+        hardware: "Apple Silicon Mac and GitHub Actions"
+      prompting_notes: >-
+        Human selected the target conjecture, enforced zero-sorry and pure-Init
+        verification standards, audited statement fidelity, and directed packaging.
+  spend_usd: "subscription-based"
+  notes: >-
+    Mechanically verified by Lean 4.35.0, leanchecker --fresh, independent Python
+    verifier (verify.py), and Palomar Comparator preflight.
+
+fidelity:
+  divergences: >-
+    None known. The octal/quaternary move rule 0.3122 is encoded directly in
+    Spec.smaller (removing 1 leaves 0 or positive, removing 2 leaves 0 only,
+    removing 3 or 4 leaves positive), and misere play gives terminal positions
+    (no legal moves) winning outcome true for the player to move.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Hemant Kumar (oversight and provenance audit)"
+    - "Independent automated proof and spec-fidelity audit (AUDIT.md)"
+  notes: >-
+    Mechanically verified with zero warnings, leanchecker --fresh, and independent
+    Python verification of all 5,184 transfer equations. No external human
+    mathematical referee has reviewed yet.
+
+alignment:
+  namespace: "LiangQuaternary41"
+  statements:
+    - source: "Kai Liang (arXiv:2611.29198v1, Conjecture 4.1) — disproof and sharp cutoff k = 3"
+      lean: "LiangQuaternary41.disproof_and_sharp_cutoff"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        Proves ¬ ClassifiedFrom 0 and ∀ k, ClassifiedFrom k ↔ 3 ≤ k using only
+        [propext, Quot.sound, Classical.choice].

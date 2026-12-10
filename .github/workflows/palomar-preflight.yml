@@ -1,0 +1,74 @@
+name: Palomar Mechanical Preflight
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preflight-03:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight003
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"problems/03-temporal-fairness-3x8/lean","comparator_config_path":"problems/03-temporal-fairness-3x8/lean/comparator.json","formalization_metadata_path":"problems/03-temporal-fairness-3x8/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  preflight-04:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight004
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"problems/04-liu-mds-even-all/lean","comparator_config_path":"problems/04-liu-mds-even-all/lean/comparator.json","formalization_metadata_path":"problems/04-liu-mds-even-all/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  preflight-05:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight005
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"problems/05-board-game-parking-52/lean","comparator_config_path":"problems/05-board-game-parking-52/lean/comparator.json","formalization_metadata_path":"problems/05-board-game-parking-52/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  preflight-07:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight007
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"problems/07-liang-quaternary-41/lean","comparator_config_path":"problems/07-liang-quaternary-41/lean/comparator.json","formalization_metadata_path":"problems/07-liang-quaternary-41/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  preflight-08:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight008
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"problems/08-coons-liminf-counterexample/lean","comparator_config_path":"problems/08-coons-liminf-counterexample/lean/comparator.json","formalization_metadata_path":"problems/08-coons-liminf-counterexample/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
+
+  preflight-09:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: preflight009
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"problems/09-blake-quaternion-5-2/lean","comparator_config_path":"problems/09-blake-quaternion-5-2/lean/comparator.json","formalization_metadata_path":"problems/09-blake-quaternion-5-2/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'

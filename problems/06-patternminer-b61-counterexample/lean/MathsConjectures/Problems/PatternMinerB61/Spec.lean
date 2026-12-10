@@ -1,3 +1,9 @@
+module
+
+public import Init
+
+@[expose] public section
+
 namespace Spec
 
 /-- A permutation of `Fin m`, packaged with its two-sided inverse. -/
